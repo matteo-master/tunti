@@ -162,7 +162,7 @@ More answers: **[docs/FAQ.md](docs/en/FAQ.md)**
 
 - **Version**: 1.9.27 Beta (30 November 2026).
 - **Updates**: automatic and signed (Hugging Face → website → download server).
-- **Bugs and ideas**: open an [issue](https://github.com/matteomastropasqua001-ui/tunti-docs/issues) with your version and what happened. Logs are in `%APPDATA%\Tunti\logs` (keys are masked automatically).
+- **Bugs and ideas**: open an [issue](https://github.com/matteomastropasqua001-ui/tunti/issues) with your version and what happened. Logs are in `%APPDATA%\Tunti\logs` (keys are masked automatically).
 
 ---
 

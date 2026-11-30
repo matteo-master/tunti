@@ -78,7 +78,7 @@ Yes, **Remove** in Settings → Local models.
 
 ## Problems and reports
 
-Open an [issue](https://github.com/matteomastropasqua001-ui/tunti-docs/issues) including:
+Open an [issue](https://github.com/matteomastropasqua001-ui/tunti/issues) including:
 
 - Tunti version (*Settings → Updates*)
 - operating system
