@@ -1,0 +1,90 @@
+# Domande frequenti
+
+## Generali
+
+**Tunti è gratis?**
+Tunti ha una **prova di 7 giorni**; poi serve un piano (Base o Pro) o un codice. Le **AI dentro** sono gratuite: Tunti non ti fa pagare nessun servizio AI e non ti chiede chiavi.
+
+**Serve una chiave API?**
+No. Tunti funziona con servizi gratuiti **senza chiave**. Se vuoi, puoi collegare le tue (Gemini, Groq, OpenRouter…) da **+ → Connettori**: sono un extra, non una necessità.
+
+**Che lingue parla?**
+Risponde in italiano, spagnolo e inglese, e segue la lingua in cui scrivi. L'interfaccia è IT/ES/EN.
+
+**Su quali sistemi funziona?**
+Windows 10/11 a 64 bit e Raspberry Pi (Brain). Il motore è Node/Electron: altri sistemi non sono supportati ufficialmente.
+
+**I miei dati dove finiscono?**
+Restano sul tuo PC in `%APPDATA%\Tunti` (chat, memoria, impostazioni). Le AI online ricevono solo il testo della richiesta. Nessun server nostro in mezzo.
+
+**Tunti può cancellare i miei file?**
+Può modificare file solo quando glielo chiedi; prima di ogni modifica tiene una **copia di sicurezza** giornaliera (`backups`). Il controllo del computer (clic, tasti) è **spento** di default e richiede un permesso per ogni chat, con freno `Ctrl+Alt+Esc`.
+
+## Installazione
+
+**SmartScreen blocca l'installer.**
+Normale: Tunti non ha un certificato di firma a pagamento. *Ulteriori informazioni → Esegui comunque*.
+
+**L'installazione si blocca o l'installer non parte.**
+Servono ~2,5 GB liberi (l'installer contiene un motore offline da 1,1 GB). Chiudi programmi pesanti e riprova.
+
+**Posso installarlo su una chiavetta?**
+Sì: c'è la versione demo portatile per la chiavetta TUNTI.
+
+**Come disinstallo?**
+*Impostazioni di Windows → App → Tunti → Disinstalla*. I dati restano in `%APPDATA%\Tunti`.
+
+## Uso quotidiano
+
+**Tunti sembra bloccato.**
+Premi **Stop**: dalla versione 1.9.19 il turno si ferma subito. Se non basta, chiudi e riapri Tunti: la cronologia resta.
+
+**Le risposte sono lente.**
+Le AI gratuite hanno code e pause (Pollinations circa una risposta ogni 30 s). Tunti passa da solo al servizio successivo; se vuoi velocità, attiva un modello locale.
+
+**Tunti dice «no free AI is reachable».**
+Sei offline o tutti i servizi gratuiti sono momentaneamente occupati. Controlla la connessione: il motore locale di riserva dovrebbe rispondere da solo.
+
+**Come gli insegno qualcosa?**
+Scrivi *«impara: …»* (lezioni), *«ricorda che …»* (fatti), oppure usa *Guarda con me* su un video: alla fine ti propone le lezioni da tenere.
+
+**Posso fermarlo mentre lavora?**
+Sì: **Stop** nella chat, oppure `Ctrl+Alt+Esc` se sta controllando il computer.
+
+## Ufficio IA
+
+**Quanto costa l'ufficio?**
+Niente: usa solo AI gratuite e dati gratuiti (mappa, immagini).
+
+**Perché i worker restano fermi?**
+L'ufficio lavora per **ordini**: dagli un ordine e vedrai gli agenti muoversi. Se non c'è un ordine, aspettano.
+
+**Posso fermarli o mandarli in pausa?**
+Sì: i bottoni **Pausa**, **Al lavoro**, **A casa** nella pagina 3D.
+
+**Perché non pubblicano su Instagram?**
+Se Instagram chiede il setup del dispositivo o il login, Tunti si ferma (non insiste). Sblocca quella schermata dal telefono e riprova.
+
+## Modelli locali
+
+**Devo scaricarli?**
+No. Servono solo se vuoi privacy totale o lavorare offline.
+
+**Quanta RAM serve?**
+Da ~4 GB (solo testo) a ~6,5 GB (Q4 + projector). Con poca RAM usa IQ3 + projector Q8 o gemma3:4b.
+
+**Posso cancellarli?**
+Sì, **Remove** in Impostazioni → Local models.
+
+## Problemi e segnalazioni
+
+Apri una [issue](https://github.com/MasterBudz/tunti/issues) indicando:
+
+- versione di Tunti (*Impostazioni → Aggiornamenti*)
+- sistema operativo
+- cosa hai chiesto e cosa è successo
+- se puoi, le ultime righe di `%APPDATA%\Tunti\logs` (le chiavi sono già mascherate)
+
+---
+
+Torna al **[README](../README.md)** · Altre guide in **[docs/](.)**
