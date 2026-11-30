@@ -2,7 +2,7 @@
 
 You can write in **English, Italian or Spanish**.
 
-Thanks for helping make Tunti better. Before opening a report, check the [FAQ](https://github.com/matteomastropasqua001-ui/tunti/blob/main/docs/FAQ.md).
+Thanks for helping make Tunti better. Before opening a report, check the [FAQ](https://github.com/matteo-master/tunti/blob/main/docs/FAQ.md).
 
 ## What to include
 
@@ -17,7 +17,7 @@ Thanks for helping make Tunti better. Before opening a report, check the [FAQ](h
 ## What is not an issue
 
 - **Licence or refund requests** → from the website, account section.
-- **How to install** → [INSTALL-WINDOWS.md](https://github.com/matteomastropasqua001-ui/tunti/blob/main/docs/INSTALL-WINDOWS.md) / [INSTALL-RASPBERRY.md](https://github.com/matteomastropasqua001-ui/tunti/blob/main/docs/INSTALL-RASPBERRY.md).
+- **How to install** → [INSTALL-WINDOWS.md](https://github.com/matteo-master/tunti/blob/main/docs/INSTALL-WINDOWS.md) / [INSTALL-RASPBERRY.md](https://github.com/matteo-master/tunti/blob/main/docs/INSTALL-RASPBERRY.md).
 - **Feature ideas** → open a *Discussion* or an issue labelled `idea`.
 
 Thank you.

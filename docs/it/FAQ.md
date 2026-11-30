@@ -78,7 +78,7 @@ Sì, **Remove** in Impostazioni → Local models.
 
 ## Problemi e segnalazioni
 
-Apri una [issue](https://github.com/matteomastropasqua001-ui/tunti/issues) indicando:
+Apri una [issue](https://github.com/matteo-master/tunti/issues) indicando:
 
 - versione di Tunti (*Impostazioni → Aggiornamenti*)
 - sistema operativo

@@ -180,7 +180,7 @@ Altre risposte: **[docs/it/FAQ.md](docs/it/FAQ.md)**
 
 - **Versione**: 1.9.28 Beta (30 novembre 2026).
 - **Aggiornamenti**: automatici e firmati (Hugging Face → sito → download server).
-- **Bug e proposte**: apri una [issue](https://github.com/matteomastropasqua001-ui/tunti/issues) con la versione e cosa è successo. I log sono in `%APPDATA%\Tunti\logs` (le chiavi sono mascherate da sole).
+- **Bug e proposte**: apri una [issue](https://github.com/matteo-master/tunti/issues) con la versione e cosa è successo. I log sono in `%APPDATA%\Tunti\logs` (le chiavi sono mascherate da sole).
 
 ---
 

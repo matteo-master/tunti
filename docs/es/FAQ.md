@@ -78,7 +78,7 @@ Sí, **Remove** en Ajustes → Modelos locales.
 
 ## Problemas e informes
 
-Abre una [issue](https://github.com/matteomastropasqua001-ui/tunti/issues) indicando:
+Abre una [issue](https://github.com/matteo-master/tunti/issues) indicando:
 
 - versión de Tunti (*Ajustes → Actualizaciones*)
 - sistema operativo
