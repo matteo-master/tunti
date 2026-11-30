@@ -2,7 +2,7 @@
 
 Le stesse voci che trovi sul sito, in [tunti.freedev.app/novita.html](https://tunti.freedev.app/novita.html).
 
-## 1.9.28 — 30 novembre 2026
+## 1.9.29 — 30 novembre 2026
 
 - **La visione locale funziona**: con il projector immagini (Q8, 0,5 GB) e Nemotron Bolt IQ3 sulla CPU, Tunti legge le foto **offline**.
 - Se la RAM è poca passa da solo a **gemma3:4b**.

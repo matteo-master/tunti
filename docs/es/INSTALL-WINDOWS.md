@@ -15,13 +15,13 @@
 ## 1. Descarga
 
 - Desde la web: <https://tunti.freedev.app> → **Descargar**
-- O directamente: [`Tunti-Setup-1.9.28.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-1.9.28.exe) (1,69 GB)
+- O directamente: [`Tunti-Setup-1.9.29.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-1.9.29.exe) (1,69 GB)
 
 Comprueba la huella (opcional pero recomendable):
 
 ```powershell
-Get-FileHash .\Tunti-Setup-1.9.28.exe -Algorithm SHA256
-# 7D4DEBD939DD493BFD98BB56A82867BEEAA8C1AAFD2DD4A1B3797190872B73C5
+Get-FileHash .\Tunti-Setup-1.9.29.exe -Algorithm SHA256
+# D182E2ACED1C6477669856D5E548B32D5D4D50D3A404420F139FDAB7FEAF8101
 ```
 
 ## 2. Instala
