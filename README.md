@@ -175,7 +175,7 @@ Altre risposte: **[docs/FAQ.md](docs/FAQ.md)**
 
 - **Versione**: 1.9.27 Beta (30 novembre 2026).
 - **Aggiornamenti**: automatici e firmati (Hugging Face → sito → download server).
-- **Bug e proposte**: apri una [issue](https://github.com/MasterBudz/tunti/issues) con la versione e cosa è successo. I log sono in `%APPDATA%\Tunti\logs` (mascherano da soli le chiavi).
+- **Bug e proposte**: apri una [issue](https://github.com/matteomastropasqua001-ui/tunti-docs/issues) con la versione e cosa è successo. I log sono in `%APPDATA%\Tunti\logs` (mascherano da soli le chiavi).
 
 ---
 
