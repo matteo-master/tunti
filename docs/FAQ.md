@@ -1,90 +1,90 @@
-# Domande frequenti
+# Frequently asked questions
 
-## Generali
+## General
 
-**Tunti è gratis?**
-Tunti ha una **prova di 7 giorni**; poi serve un piano (Base o Pro) o un codice. Le **AI dentro** sono gratuite: Tunti non ti fa pagare nessun servizio AI e non ti chiede chiavi.
+**Is Tunti free?**
+Tunti has a **7-day trial**; after that you need a plan (Base or Pro) or a code. The **AI inside** is free: Tunti never charges you for an AI service and never asks for keys.
 
-**Serve una chiave API?**
-No. Tunti funziona con servizi gratuiti **senza chiave**. Se vuoi, puoi collegare le tue (Gemini, Groq, OpenRouter…) da **+ → Connettori**: sono un extra, non una necessità.
+**Do I need an API key?**
+No. Tunti runs on free, key-less services. If you want, you can add your own (Gemini, Groq, OpenRouter…) under **+ → Connectors**: they are optional.
 
-**Che lingue parla?**
-Risponde in italiano, spagnolo e inglese, e segue la lingua in cui scrivi. L'interfaccia è IT/ES/EN.
+**Which languages does it speak?**
+It answers in English, Italian and Spanish, and follows the language you write in. The interface is EN/ES/IT.
 
-**Su quali sistemi funziona?**
-Windows 10/11 a 64 bit e Raspberry Pi (Brain). Il motore è Node/Electron: altri sistemi non sono supportati ufficialmente.
+**Which systems are supported?**
+Windows 10/11 64-bit and Raspberry Pi (Brain). The engine is Node/Electron: other systems are not officially supported.
 
-**I miei dati dove finiscono?**
-Restano sul tuo PC in `%APPDATA%\Tunti` (chat, memoria, impostazioni). Le AI online ricevono solo il testo della richiesta. Nessun server nostro in mezzo.
+**Where do my data go?**
+They stay on your PC in `%APPDATA%\Tunti` (chats, memory, settings). Online AI services only receive the text of your request. No server of ours in between.
 
-**Tunti può cancellare i miei file?**
-Può modificare file solo quando glielo chiedi; prima di ogni modifica tiene una **copia di sicurezza** giornaliera (`backups`). Il controllo del computer (clic, tasti) è **spento** di default e richiede un permesso per ogni chat, con freno `Ctrl+Alt+Esc`.
+**Can Tunti delete my files?**
+It only changes files when you ask it to, and it keeps a **daily backup** before modifying anything. Computer control (clicks, keys) is **off** by default, requires permission per chat, and has a `Ctrl+Alt+Esc` kill switch.
 
-## Installazione
+## Installation
 
-**SmartScreen blocca l'installer.**
-Normale: Tunti non ha un certificato di firma a pagamento. *Ulteriori informazioni → Esegui comunque*.
+**SmartScreen blocks the installer.**
+Expected: Tunti has no paid code-signing certificate. *More info → Run anyway*.
 
-**L'installazione si blocca o l'installer non parte.**
-Servono ~2,5 GB liberi (l'installer contiene un motore offline da 1,1 GB). Chiudi programmi pesanti e riprova.
+**The install gets stuck or won't start.**
+You need ~2.5 GB free (the installer bundles a 1.1 GB offline engine). Close heavy programs and retry.
 
-**Posso installarlo su una chiavetta?**
-Sì: c'è la versione demo portatile per la chiavetta TUNTI.
+**Can I run it from a USB stick?**
+Yes: there is the portable demo version for the TUNTI USB stick.
 
-**Come disinstallo?**
-*Impostazioni di Windows → App → Tunti → Disinstalla*. I dati restano in `%APPDATA%\Tunti`.
+**How do I uninstall?**
+*Windows Settings → Apps → Tunti → Uninstall.* Data stays in `%APPDATA%\Tunti`.
 
-## Uso quotidiano
+## Day to day
 
-**Tunti sembra bloccato.**
-Premi **Stop**: dalla versione 1.9.19 il turno si ferma subito. Se non basta, chiudi e riapri Tunti: la cronologia resta.
+**Tunti seems stuck.**
+Press **Stop**: since version 1.9.19 the turn stops immediately. If that is not enough, restart Tunti — the history is preserved.
 
-**Le risposte sono lente.**
-Le AI gratuite hanno code e pause (Pollinations circa una risposta ogni 30 s). Tunti passa da solo al servizio successivo; se vuoi velocità, attiva un modello locale.
+**The answers are slow.**
+Free AI services have queues and cooldowns (Pollinations about one answer every 30 s). Tunti moves to the next service automatically; if you want speed, use a local model.
 
-**Tunti dice «no free AI is reachable».**
-Sei offline o tutti i servizi gratuiti sono momentaneamente occupati. Controlla la connessione: il motore locale di riserva dovrebbe rispondere da solo.
+**Tunti says "no free AI is reachable".**
+You are offline, or every free service is momentarily busy. Check the connection: the bundled fallback engine should answer by itself.
 
-**Come gli insegno qualcosa?**
-Scrivi *«impara: …»* (lezioni), *«ricorda che …»* (fatti), oppure usa *Guarda con me* su un video: alla fine ti propone le lezioni da tenere.
+**How do I teach it something?**
+Write *"learn: …"* (lessons), *"remember that …"* (facts), or use *Watch with me* on a video: at the end it suggests the lessons to keep.
 
-**Posso fermarlo mentre lavora?**
-Sì: **Stop** nella chat, oppure `Ctrl+Alt+Esc` se sta controllando il computer.
+**Can I stop it while it is working?**
+Yes: **Stop** in the chat, or `Ctrl+Alt+Esc` if it is controlling the computer.
 
-## Ufficio IA
+## AI office
 
-**Quanto costa l'ufficio?**
-Niente: usa solo AI gratuite e dati gratuiti (mappa, immagini).
+**How much does the office cost?**
+Nothing: it only uses free AI and free data (map, images).
 
-**Perché i worker restano fermi?**
-L'ufficio lavora per **ordini**: dagli un ordine e vedrai gli agenti muoversi. Se non c'è un ordine, aspettano.
+**Why are the workers idle?**
+The office works **on orders**: give it one and you will see the agents move. Without an order, they wait.
 
-**Posso fermarli o mandarli in pausa?**
-Sì: i bottoni **Pausa**, **Al lavoro**, **A casa** nella pagina 3D.
+**Can I stop them or send them on a break?**
+Yes: the **Pause**, **Back to work** and **Go home** buttons on the 3D page.
 
-**Perché non pubblicano su Instagram?**
-Se Instagram chiede il setup del dispositivo o il login, Tunti si ferma (non insiste). Sblocca quella schermata dal telefono e riprova.
+**Why doesn't it post to Instagram?**
+If Instagram asks for device setup or login, Tunti stops (it does not insist). Clear that screen on the phone and retry.
 
-## Modelli locali
+## Local models
 
-**Devo scaricarli?**
-No. Servono solo se vuoi privacy totale o lavorare offline.
+**Do I have to download them?**
+No. They are only for full privacy or offline work.
 
-**Quanta RAM serve?**
-Da ~4 GB (solo testo) a ~6,5 GB (Q4 + projector). Con poca RAM usa IQ3 + projector Q8 o gemma3:4b.
+**How much RAM do I need?**
+From ~4 GB (text only) to ~6.5 GB (Q4 + projector). With little RAM use IQ3 + Q8 projector or gemma3:4b.
 
-**Posso cancellarli?**
-Sì, **Remove** in Impostazioni → Local models.
+**Can I delete them?**
+Yes, **Remove** in Settings → Local models.
 
-## Problemi e segnalazioni
+## Problems and reports
 
-Apri una [issue](https://github.com/matteomastropasqua001-ui/tunti-docs/issues) indicando:
+Open an [issue](https://github.com/matteomastropasqua001-ui/tunti-docs/issues) including:
 
-- versione di Tunti (*Impostazioni → Aggiornamenti*)
-- sistema operativo
-- cosa hai chiesto e cosa è successo
-- se puoi, le ultime righe di `%APPDATA%\Tunti\logs` (le chiavi sono già mascherate)
+- Tunti version (*Settings → Updates*)
+- operating system
+- what you asked for and what happened
+- if possible, the last lines of `%APPDATA%\Tunti\logs` (keys are already masked)
 
 ---
 
-Torna al **[README](../README.md)** · Altre guide in **[docs/](.)**
+Back to the **[README](../README.md)** · More guides in **[docs/](.)**

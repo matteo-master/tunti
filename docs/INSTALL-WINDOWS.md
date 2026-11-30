@@ -1,79 +1,79 @@
-# Installare Tunti su Windows
+# Install Tunti on Windows
 
-**Requisiti**
+**Requirements**
 
-| Voce | Minimo | Consigliato |
+| Item | Minimum | Recommended |
 |---|---|---|
-| Sistema | Windows 10 a 64 bit | Windows 11 a 64 bit |
-| Memoria | 8 GB | 16 GB |
-| Disco | 2,5 GB liberi | 5 GB (i modelli locali sono opzionali) |
-| Rete | necessaria per le AI online | — |
-| Scheda video | qualunque | una GPU aiuta i modelli locali |
+| OS | Windows 10 64-bit | Windows 11 64-bit |
+| Memory | 8 GB | 16 GB |
+| Disk | 2.5 GB free | 5 GB (local models are optional) |
+| Network | needed for the online AI | — |
+| GPU | any | a GPU helps the local models |
 
 ---
 
-## 1. Scarica
+## 1. Download
 
-- Dal sito: <https://tunti.freedev.app> → **Scarica**
-- Oppure direttamente: [`Tunti-Setup-1.9.27.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-1.9.27.exe) (1,69 GB)
+- From the website: <https://tunti.freedev.app> → **Download**
+- Or directly: [`Tunti-Setup-1.9.27.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-1.9.27.exe) (1.69 GB)
 
-Controlla l'impronta (facoltativo ma consigliato):
+Check the hash (optional but recommended):
 
 ```powershell
 Get-FileHash .\Tunti-Setup-1.9.27.exe -Algorithm SHA256
 # DDB54423EC309246492D9F64CC1621960CB9EB67F0416B2445A37A5FD1576805
 ```
 
-## 2. Installa
+## 2. Install
 
-1. Doppio clic sull'installer.
-2. Windows mostrerà **SmartScreen** («Windows ha protetto il PC»): Tunti non ha un certificato di firma a pagamento, quindi è normale. Clicca **Ulteriori informazioni → Esegui comunque**.
-3. L'installazione è silenziosa e rapida (~1 minuto). Tunti si installa in `%LOCALAPPDATA%\Programs\Tunti` (non serve essere amministratore).
-4. Alla fine si apre da solo. Se non lo fa, cerca **Tunti** nel menu Start.
+1. Double-click the installer.
+2. Windows shows **SmartScreen** ("Windows protected your PC"): Tunti has no paid code-signing certificate, so this is expected. Click **More info → Run anyway**.
+3. Installation is silent and quick (~1 minute). Tunti installs into `%LOCALAPPDATA%\Programs\Tunti` (no administrator needed).
+4. It opens automatically when done. If not, look for **Tunti** in the Start menu.
 
-> L'installazione **non** cancella le tue chat: i dati vivono in `%APPDATA%\Tunti` e restano tra una versione e l'altra.
+> Installing never deletes your chats: user data lives in `%APPDATA%\Tunti` and survives upgrades.
 
-## 3. Licenza
+## 3. Licence
 
-Al primo avvio Tunti chiede la licenza:
+On first launch Tunti asks for a licence:
 
-- **Prova**: 7 giorni, una per PC, senza carta. Premi *Prova gratis*.
-- **Codice**: se hai un codice (dal sito o da un amico), incollalo.
-- **Account**: accedi con e-mail o Google: Tunti prende da solo il codice del tuo piano.
+- **Trial**: 7 days, one per PC, no card. Click *Try for free*.
+- **Code**: paste the code you received.
+- **Account**: sign in with email or Google and Tunti fetches the licence for your plan.
 
-Senza licenza l'app non parte: è una scelta del progetto, per evitare copie pirata.
+Without a licence the app does not start — a deliberate choice against piracy.
 
-## 4. Primo giro (5 minuti)
+## 4. First five minutes
 
-1. **Nome e lingua**: in *Impostazioni → Generale* scegli la lingua (IT/ES/EN) e come vuoi essere chiamato.
-2. **Microfono e casse** (facoltativo): servono per la dettatura e per la modalità Live.
-3. **Prova un ordine**: *«apri il Blocco note e scrivi la lista della spesa»*, oppure *«cercami 10 palestre a Barcellona con il sito vecchio»*.
-4. **Controllo del computer**: è **spento** di default. Se vuoi che Tunti clicchi davvero, attivalo in *Impostazioni → Controllo del computer*: per ogni chat chiederà il permesso, e il freno `Ctrl+Alt+Esc` (o il mouse nell'angolo in alto a sinistra) ferma tutto.
+1. **Name and language**: *Settings → General* — pick the language and how you want to be called.
+2. **Microphone and speakers** (optional): needed for dictation and Live mode.
+3. **Try an order**: *"open Notepad and write my shopping list"*, or *"find 10 gyms in Barcelona with an outdated website"*.
+4. **Computer control** is **off** by default. To let Tunti actually click, enable it under *Settings → Computer control*: it asks permission for every chat, and `Ctrl+Alt+Esc` (or moving the mouse to the top-left corner) stops it instantly.
 
-## Aggiornamenti
+## Updates
 
-Tunti si aggiorna **da solo**: controlla la versione firmata su Hugging Face, ti chiede se installarla, la scarica, verifica sha512 e firma, e si riapre. Non devi fare niente.
+Tunti updates **itself**: it checks the signed version on Hugging Face, asks whether to install, downloads it, verifies sha512 and the signature, then restarts. Nothing for you to do.
 
-Per controllare a mano: *Impostazioni → Aggiornamenti*.
+To check manually: *Settings → Updates*.
 
-## Disinstallazione
+## Uninstall
 
-*Impostazioni di Windows → App → Tunti → Disinstalla.* I tuoi dati restano in `%APPDATA%\Tunti`: cancellali a mano solo se vuoi ripartire da zero (copia prima la cartella `chats`).
+*Windows Settings → Apps → Tunti → Uninstall.* Your data stays in `%APPDATA%\Tunti`; delete it by hand only if you want a clean start (copy the `chats` folder first).
 
 ---
 
-## Problemi comuni
+## Troubleshooting
 
-| Sintomo | Cosa fare |
+| Symptom | What to do |
 |---|---|
-| SmartScreen blocca l'installer | *Ulteriori informazioni → Esegui comunque* (l'app non ha certificato di firma). |
-| «Tunti ha bisogno di una licenza» | Attiva la prova gratis o incolla il codice; se hai un account, accedi dal sito. |
-| Le risposte sono lente | Le AI gratuite hanno code e pause (Pollinations ~30 s). Tunti passa da solo al servizio successivo. |
-| Un turno sembra bloccato | Premi **Stop**: dalla 1.9.19 si ferma subito. Se non basta, chiudi e riapri Tunti (il lavoro riprende dalla cronologia). |
-| Il controllo del computer non clicca | Controlla di aver attivato l'interruttore in Impostazioni e di aver dato il permesso alla chat. |
-| Il PC è pieno / l'installazione fallisce | Serve ~2,5 GB liberi: l'installer contiene un motore offline da 1,1 GB. |
-| Vuoi i log per una segnalazione | `%APPDATA%\Tunti\logs\tunti-AAAA-MM-GG.log` (le chiavi sono mascherate). |
+| SmartScreen blocks the installer | *More info → Run anyway* (no signing certificate). |
+| "Tunti needs a licence" | Start the free trial or paste your code; if you have an account, sign in from the website. |
+| Answers are slow | Free AI services have queues and cooldowns (Pollinations ~30 s). Tunti automatically moves to the next service. |
+| A turn looks stuck | Press **Stop**: since 1.9.19 it stops immediately. If that is not enough, restart Tunti — the history is preserved. |
+| Computer control does not click | Check the switch in Settings and that you granted permission to the chat. |
+| Disk full / install fails | You need ~2.5 GB free: the installer bundles a 1.1 GB offline engine. |
+| You need logs for a report | `%APPDATA%\Tunti\logs\tunti-YYYY-MM-DD.log` (keys are masked). |
 
 ---
 
-Torna al **[README](../README.md)** · Altre guide in **[docs/](.)**
+Back to the **[README](../README.md)** · More guides in **[docs/](.)**

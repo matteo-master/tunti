@@ -1,185 +1,166 @@
 # Tunti
 
 <p align="center">
-  <img src="assets/banner.svg" alt="Tunti — l'assistente AI che lavora sul tuo PC" width="100%">
+  <img src="assets/banner.svg" alt="Tunti — the AI assistant that works on your PC" width="100%">
 </p>
 
 <p align="center">
-  <b>L'assistente AI per Windows e Raspberry Pi che non risponde soltanto: lo fa per te.</b><br>
-  Solo AI gratuite, senza chiavi e senza abbonamenti obbligatori · sviluppo a Barcellona · VOLTALUNA
+  <b>The AI assistant for Windows and Raspberry Pi that doesn't just answer: it does the work for you.</b><br>
+  Free AI only, no API keys · built in Barcelona · by VOLTALUNA
 </p>
 
 <p align="center">
-  <a href="https://tunti.freedev.app"><img alt="Sito" src="https://img.shields.io/badge/sito-tunti.freedev.app-82f53b?style=for-the-badge&labelColor=0d1226"></a>
+  <a href="https://tunti.freedev.app"><img alt="Website" src="https://img.shields.io/badge/website-tunti.freedev.app-82f53b?style=for-the-badge&labelColor=0d1226"></a>
   <a href="https://huggingface.co/datasets/masterbudz01/tunti"><img alt="Download" src="https://img.shields.io/badge/download-Hugging%20Face-5eead4?style=for-the-badge&labelColor=0d1226"></a>
-  <img alt="Versione" src="https://img.shields.io/badge/versione-1.9.27%20Beta-a78bfa?style=for-the-badge&labelColor=0d1226">
-  <img alt="Piattaforme" src="https://img.shields.io/badge/Windows%2010%2F11%20%C2%B7%20Raspberry%20Pi%205-fb7185?style=for-the-badge&labelColor=0d1226">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.9.27%20Beta-a78bfa?style=for-the-badge&labelColor=0d1226">
+  <img alt="Platforms" src="https://img.shields.io/badge/Windows%2010%2F11%20%C2%B7%20Raspberry%20Pi%205-fb7185?style=for-the-badge&labelColor=0d1226">
 </p>
 
 ---
 
-## Che cos'è Tunti
+## What is Tunti
 
-**Tunti** è un agente AI per il computer: una chat che, quando le chiedi qualcosa, **agisce davvero**. Apre programmi, usa mouse e tastiera (con il tuo permesso), scrive e modifica file, cerca sul web, scrive codice, siti e giochi, crea immagini, video e modelli 3D, lavora in Unreal Engine, guida il PC e il telefono.
+**Tunti** is an AI agent for your computer: a chat that actually **acts** when you ask for something. It opens programs, uses the mouse and keyboard (with your permission), reads and edits files, searches the web, writes code, websites and games, creates images, videos and 3D models, works inside Unreal Engine, and drives your PC and phone.
 
-Lo stesso motore gira in tre posti:
+The same engine runs in three places:
 
-| Dove | Cos'è |
+| Where | What it is |
 |---|---|
-| **Tunti per PC** | App per Windows 10/11: agente completo, con l'**ufficio IA in 3D**. |
-| **Tunti Brain** | Il Tunti sempre acceso di casa, su Raspberry Pi 5: si chiama per nome, risponde a voce, vede con la telecamera, comanda i telefoni. |
-| **Tunti Face** | Schermo touch da scrivania (ESP32) che parla con PC e Brain. |
+| **Tunti for PC** | Windows 10/11 app: the full agent, with the **3D AI office**. |
+| **Tunti Brain** | The always-on assistant at home, on a Raspberry Pi 5: call it by name, it answers by voice, sees through its camera, controls your phones. |
+| **Tunti Face** | A small touch screen (ESP32) for your desk that talks to the PC and the Brain. |
 
-C'è anche l'**app del telefono** (PWA servita dal PC o dal Brain) e una **chiavetta USB** per la demo e l'installazione senza internet.
+There is also a **phone app** (a PWA served by the PC or the Brain) and a **USB stick** for offline demo and installation.
 
-> **Nessun costo nascosto.** Tunti usa una catena di AI **gratuite e senza chiavi** (Kilo, MiniCPM, Pollinations…), con un motore locale di riserva sempre incluso. Non serve nessun account AI, nessuna carta, nessun credito.
+> **No hidden costs.** Tunti runs on a chain of **free, key-less AI services** (Kilo, MiniCPM, Pollinations…), with a bundled local engine as a fallback. No AI account, no card, no credits.
 
 ---
 
-## Scarica
+## Download
 
-| Cosa | File | Note |
+| What | File | Notes |
 |---|---|---|
-| **Tunti per PC** | [`Tunti-Setup-1.9.27.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-1.9.27.exe) | Windows 10/11 a 64 bit · **1,69 GB** (contiene il motore offline) |
-| **Tunti Brain** | [`Tunti-Raspberry-1.9.27.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-1.9.27.tar.gz) | Raspberry Pi 5 · Raspberry Pi OS 64 bit |
-| Aggiornamenti | [`update.json`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/update.json) | Firmato: Tunti si aggiorna da solo |
+| **Tunti for PC** | [`Tunti-Setup-1.9.27.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-1.9.27.exe) | Windows 10/11 64-bit · **1.69 GB** (includes the offline engine) |
+| **Tunti Brain** | [`Tunti-Raspberry-1.9.27.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-1.9.27.tar.gz) | Raspberry Pi 5 · Raspberry Pi OS 64-bit |
+| Updates | [`update.json`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/update.json) | Signed feed: Tunti updates itself |
 
-Impronte della versione **1.9.27** (controllale dopo il download):
+Checksums for version **1.9.27**:
 
 ```
-Tunti-Setup-1.9.27.exe       SHA-256  DDB54423EC309246492D9F64CC1621960CB9EB67F0416B2445A37A5FD1576805
+Tunti-Setup-1.9.27.exe        SHA-256  DDB54423EC309246492D9F64CC1621960CB9EB67F0416B2445A37A5FD1576805
 Tunti-Raspberry-1.9.27.tar.gz SHA-256  0FE3E2D85BB93BD4768D124517D3B457707F3B6DA37CE65E1649DC0ECBA72091
 ```
 
-Sul PC, per verificare: `Get-FileHash .\Tunti-Setup-1.9.27.exe -Algorithm SHA256`
+On Windows, to verify: `Get-FileHash .\Tunti-Setup-1.9.27.exe -Algorithm SHA256`
 
-> I file stanno su **Hugging Face** (link sopra) e sul sito. In questa repository **non ci sono binari**: solo documentazione e immagini.
-
----
-
-## Installazione in 3 passi
-
-1. **Scarica** `Tunti-Setup-1.9.27.exe` e aprilo. Windows mostrerà l'avviso SmartScreen (l'app non ha un certificato a pagamento): *Ulteriori informazioni → Esegui comunque*.
-2. **Installa** e apri Tunti. Al primo avvio mette la sua icona nella barra delle applicazioni e **chiede la licenza**: hai **7 giorni di prova** automatici, oppure attiva un codice.
-3. **Accedi** con il tuo account (e-mail o Google) dal sito: Tunti prende da solo il codice del tuo piano.
-
-Guida completa, requisiti e problemi comuni: **[docs/INSTALL-WINDOWS.md](docs/INSTALL-WINDOWS.md)** · Per il Raspberry: **[docs/INSTALL-RASPBERRY.md](docs/INSTALL-RASPBERRY.md)**
+> Builds are hosted on **Hugging Face** (links above) and on the website. This repository contains **no binaries**: only documentation and images.
 
 ---
 
-## Com'è fatto
+## Install in three steps
 
-<p align="center">
-  <img src="assets/ufficio-3d.png" alt="L'ufficio IA in 3D di Tunti" width="49%">
-  <img src="assets/ufficio-pausa.png" alt="I lavoratori in pausa: sigaretta, merenda e console" width="49%">
-</p>
-<p align="center">
-  <sub><b>A sinistra</b>: l'ufficio IA in 3D con i 16 agenti e la CEO Vera. <b>A destra</b>: la pausa — si esce dalla scrivania, si va a fumare, a fare merenda e alla console.</sub>
-</p>
+1. **Download** `Tunti-Setup-1.9.27.exe` and run it. Windows shows the SmartScreen warning (the app has no paid code-signing certificate): *More info → Run anyway*.
+2. **Install** and open Tunti. On first launch it asks for a licence: you get an automatic **7-day trial**, or you activate a code.
+3. **Sign in** with your account (email or Google) from the website: Tunti picks up the licence for your plan automatically.
 
-<p align="center">
-  <img src="assets/impostazioni-modelli.png" alt="Impostazioni → Local models" width="76%">
-</p>
-<p align="center">
-  <sub><b>Impostazioni → Local models</b>: i modelli opzionali si scaricano con un bottone e si rimuovono con un clic. L'installer resta leggero.</sub>
-</p>
+Full guide, requirements and troubleshooting: **[docs/INSTALL-WINDOWS.md](docs/INSTALL-WINDOWS.md)** · For the Raspberry: **[docs/INSTALL-RASPBERRY.md](docs/INSTALL-RASPBERRY.md)**
 
 ---
 
-## Cosa sa fare
+## What it can do
 
-| Area | Esempi |
+| Area | Examples |
 |---|---|
-| **Computer** | apre programmi, clicca, scrive, compila moduli, guarda lo schermo (permesso per ogni chat, freno `Ctrl+Alt+Esc`) |
-| **File e codice** | legge e scrive file, progetti interi, siti web, script; copia di sicurezza prima di ogni modifica |
-| **Web** | cerca, legge pagine, riassume, trova aziende e contatti reali (OpenStreetMap) |
-| **Contenuti** | testi, caption, immagini AI, video brevi, modelli 3D, foto → 3D |
-| **Unreal Engine** | crea progetti, importa modelli, posiziona oggetti, labirinti horror, packaging del gioco |
-| **Ufficio IA in 3D** | una CEO AI (Vera) e 16 agenti in 4 reparti che lavorano davvero, con turni e tetti giornalieri |
-| **Telefono** | legge lo schermo, apre app, tocca, scrive, WhatsApp e Instagram (solo quando glielo chiedi) |
-| **Voce** | parla (Kokoro, offline), ascolta (Whisper), modalità Live, "Guarda con me" |
-| **Memoria** | ricorda i fatti che gli dici, le tue abitudini e le lezioni che gli insegni; storico infinito |
-| **Casa** | Brain sempre acceso, Face sulla scrivania, telecamere e sensori |
+| **Computer** | opens programs, clicks, types, fills in forms, looks at the screen (permission asked per chat, `Ctrl+Alt+Esc` kill switch) |
+| **Files & code** | reads and writes files and whole projects, websites, scripts; keeps a backup before every change |
+| **Web** | searches, reads pages, summarises, finds real businesses and contacts (OpenStreetMap) |
+| **Content** | texts, captions, AI images, short videos, 3D models, photo → 3D |
+| **Unreal Engine** | creates projects, imports models, places objects, horror mazes, packages the game |
+| **3D AI office** | an AI CEO (Vera) and 16 agents in 4 departments that really work, with shifts and daily caps |
+| **Phone** | reads the screen, opens apps, taps, types, WhatsApp and Instagram (only when you ask) |
+| **Voice** | speaks (Kokoro, offline), listens (Whisper), Live mode, "Watch with me" |
+| **Memory** | remembers facts you tell it, your habits, and lessons you teach it; unlimited history |
+| **Home** | always-on Brain, Face on the desk, cameras and sensors |
 
 ---
 
-## L'ufficio IA in 3D
+## The 3D AI office
 
-Dai un ordine — *«ufficio, trova 20 ristoranti a Gràcia senza sito e prepara i messaggi»* — e la CEO AI lo divide tra gli agenti giusti. Lavorano in parallelo, ognuno scrive il suo lavoro, e alla fine trovi un **rapporto** con i risultati.
+Give it an order — *"office, find 20 restaurants in Gràcia with no website and draft the messages"* — and the AI CEO splits it across the right agents. They work in parallel, each one writes its own work, and at the end you get a **report** with the actual results.
 
-- **Turni**: *«mettetevi al lavoro per 8 ore»* → gironi di lavoro in background, un giro ogni 30–180 minuti, la chat resta libera.
-- **Tetti veri** per non farsi bloccare gli account: **3 post, 20 follow, 15 like, 10 messaggi al giorno**, controllati prima di ogni azione.
-- **Bottoni** nella pagina 3D: **Pausa** (i lavoratori escono dalla scrivania, sigaretta e console), **Al lavoro**, **A casa** (fine turno).
+- **Shifts**: *"work for 8 hours"* → background rounds, one every 30–180 minutes, the chat stays free.
+- **Real daily caps** so accounts don't get blocked: **3 posts, 20 follows, 15 likes, 10 DMs per day**, checked before every action.
+- **Buttons** on the 3D page: **Pause** (workers leave their desks — cigarette, snack, console), **Back to work**, **Go home** (end of shift).
 
-Guida: **[docs/GUIDA-UFFICIO-IA.md](docs/GUIDA-UFFICIO-IA.md)**
+Guide: **[docs/GUIDE-AI-OFFICE.md](docs/GUIDE-AI-OFFICE.md)**
 
 ---
 
-## Modelli locali (opzionali)
+## Local models (optional)
 
-Tunti funziona **senza** scaricare niente. Se vuoi un cervello suo, in **Impostazioni → Local models** trovi i bottoni per scaricare, a richiesta:
+Tunti works **without** downloading anything. If you want a brain of your own, **Settings → Local models** has one-click downloads:
 
-| Modello | Peso | Cosa fa |
+| Model | Size | What it does |
 |---|---|---|
-| **Nemotron 3.5 Bolt E4B** (q4 / iq3) | 4,7 / 3,4 GB | modello aperto NVIDIA (8B, 4B attivi, 64K di contesto) |
-| **Projector immagini** (Q8) | 0,5 GB | fa **vedere le foto** a Bolt, offline |
-| **gemma3:4b** (Ollama) | 3,4 GB | visione locale alternativa, più leggera |
+| **Nemotron 3.5 Bolt E4B** (q4 / iq3) | 4.7 / 3.4 GB | open NVIDIA model (8B total, 4B active, 64K context) |
+| **Image projector** (Q8) | 0.5 GB | lets Bolt **see photos**, offline |
+| **gemma3:4b** (Ollama) | 3.4 GB | lighter local vision alternative |
 
-Tutto si cancella con un clic: l'installer resta leggero. Dettagli e requisiti di RAM: **[docs/MODELLI-LOCALI.md](docs/MODELLI-LOCALI.md)**
-
----
-
-## Account, licenza e prezzi
-
-- **Prova**: 7 giorni, una per PC, senza carta.
-- **Piani**: Base e Pro (più dispositivi), gestiti dal sito.
-- **Licenza**: codice firmato (Ed25519). Senza licenza Tunti non parte: è una scelta, per evitare copie pirata.
-- Pagamenti: Gumroad (Paddle in approvazione).
-
-Dettagli: **[docs/ACCOUNT-E-LICENZE.md](docs/ACCOUNT-E-LICENZE.md)** · Contratto d'uso: **[docs/LICENSE.md](docs/LICENSE.md)**
+Everything can be removed with one click: the installer stays light. RAM requirements: **[docs/LOCAL-MODELS.md](docs/LOCAL-MODELS.md)**
 
 ---
 
-## Guide
+## Accounts, licence and pricing
 
-| Guida | Contenuto |
+- **Trial**: 7 days, one per PC, no card.
+- **Plans**: Base and Pro (more devices), managed from the website.
+- **Licence**: a signed code (Ed25519). Without one Tunti won't start — a deliberate choice against piracy.
+- Payments: Gumroad (Paddle pending approval).
+
+Details: **[docs/ACCOUNT-AND-LICENCES.md](docs/ACCOUNT-AND-LICENCES.md)** · Terms of use: **[docs/LICENSE.md](docs/LICENSE.md)**
+
+---
+
+## Guides
+
+| Guide | Contents |
 |---|---|
-| [Installazione su Windows](docs/INSTALL-WINDOWS.md) | requisiti, SmartScreen, licenza, aggiornamenti, disinstallazione |
-| [Installazione sul Raspberry](docs/INSTALL-RASPBERRY.md) | tar, `install.sh`, servizi, portale di configurazione, Brain |
-| [Ufficio IA](docs/GUIDA-UFFICIO-IA.md) | ordini, turni, tetti, bottoni, rapporti |
-| [Telefono](docs/GUIDA-TELEFONO.md) | app web, QR, comandi dal telefono, controllo del telefono |
-| [Brain e Face](docs/GUIDA-BRAIN-E-FACE.md) | voce, telecamera, schermo ESP32, fuori casa |
-| [Modelli locali](docs/MODELLI-LOCALI.md) | Bolt, projector, gemma3, RAM, download |
-| [FAQ](docs/FAQ.md) | domande frequenti e problemi comuni |
-| [Novità](docs/CHANGELOG.md) | cosa è cambiato, versione per versione |
+| [Install on Windows](docs/INSTALL-WINDOWS.md) | requirements, SmartScreen, licence, updates, uninstall |
+| [Install on a Raspberry](docs/INSTALL-RASPBERRY.md) | tarball, `install.sh`, services, setup portal, the Brain |
+| [AI office](docs/GUIDE-AI-OFFICE.md) | orders, shifts, caps, buttons, reports |
+| [Phone](docs/GUIDE-PHONE.md) | web app, QR, phone commands, controlling your phone |
+| [Brain and Face](docs/GUIDE-BRAIN-AND-FACE.md) | voice, camera, ESP32 screen, away from home |
+| [Local models](docs/LOCAL-MODELS.md) | Bolt, projector, gemma3, RAM, downloads |
+| [FAQ](docs/FAQ.md) | common questions and problems |
+| [Changelog](docs/CHANGELOG.md) | what changed, version by version |
 
 ---
 
-## Domande frequenti (breve)
+## Quick FAQ
 
-**Serve una chiave API?** No. Tunti funziona con servizi gratuiti senza chiave; se vuoi puoi collegare le tue (Gemini, Groq…) da **+ → Connettori**, ma non è necessario.
+**Do I need an API key?** No. Tunti runs on free key-less services. You *can* add your own keys (Gemini, Groq…) under **+ → Connectors**, but it is not required.
 
-**Serve internet?** Per le AI sì (sono online e gratuite). Con i modelli locali scaricati e il motore di riserva incluso, Tunti continua a funzionare anche offline.
+**Does it need internet?** For the online AI, yes — they are free services. With the local models downloaded and the bundled fallback engine, Tunti keeps working offline too.
 
-**I miei dati vanno da qualche parte?** Restano sul tuo PC (`%APPDATA%\Tunti`). Le AI gratuite ricevono solo il testo della richiesta, come qualsiasi chat online. Nessun server nostro in mezzo.
+**Where do my data go?** They stay on your PC (`%APPDATA%\Tunti`). The free AI services only receive the text of your request, like any online chat. No server of ours in between.
 
-**Posso usarlo su più PC?** Il piano Base è 1 dispositivo, il Pro 3.
+**Can I use it on more than one PC?** Base plan is 1 device, Pro is 3.
 
-**Funziona su Mac o Linux?** Oggi Windows 10/11 e Raspberry Pi OS. Il motore è Node/Electron: altri sistemi non sono supportati ufficialmente.
+**Mac or Linux?** Today Windows 10/11 and Raspberry Pi OS. The engine is Node/Electron; other systems are not officially supported.
 
-Altre risposte: **[docs/FAQ.md](docs/FAQ.md)**
+More answers: **[docs/FAQ.md](docs/FAQ.md)**
 
 ---
 
-## Stato del progetto
+## Project status
 
-- **Versione**: 1.9.27 Beta (30 novembre 2026).
-- **Aggiornamenti**: automatici e firmati (Hugging Face → sito → download server).
-- **Bug e proposte**: apri una [issue](https://github.com/matteomastropasqua001-ui/tunti-docs/issues) con la versione e cosa è successo. I log sono in `%APPDATA%\Tunti\logs` (mascherano da soli le chiavi).
+- **Version**: 1.9.27 Beta (30 November 2026).
+- **Updates**: automatic and signed (Hugging Face → website → download server).
+- **Bugs and ideas**: open an [issue](https://github.com/matteomastropasqua001-ui/tunti-docs/issues) with your version and what happened. Logs are in `%APPDATA%\Tunti\logs` (keys are masked automatically).
 
 ---
 
 <p align="center">
-  <b>VOLTALUNA</b> · Sviluppato a Barcellona · <a href="https://tunti.freedev.app">tunti.freedev.app</a><br>
-  <sub>Questo repository contiene solo documentazione, immagini e link: nessun codice del progetto, nessun installer.</sub>
+  <b>VOLTALUNA</b> · Built in Barcelona · <a href="https://tunti.freedev.app">tunti.freedev.app</a><br>
+  <sub>This repository contains documentation, images and download links only: no project source code, no installers.</sub>
 </p>

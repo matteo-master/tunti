@@ -1,117 +1,117 @@
-# Novità, versione per versione
+# Changelog
 
-Le stesse voci che trovi sul sito, in [tunti.freedev.app/novita.html](https://tunti.freedev.app/novita.html).
+Same entries as the website, in [tunti.freedev.app/novita.html](https://tunti.freedev.app/novita.html).
 
-## 1.9.27 — 30 novembre 2026
+## 1.9.27 — 30 November 2026
 
-- **Visione locale funzionante**: con il projector immagini (Q8, 0,5 GB) e Nemotron Bolt IQ3 sulla CPU, Tunti legge le foto **offline**.
-- Se la RAM non basta, passa da solo a **gemma3:4b**.
-- Se il modello si "perde" nel ragionamento, Tunti riprova con più spazio: la risposta arriva.
+- **Local vision works**: with the image projector (Q8, 0.5 GB) and Nemotron Bolt IQ3 on the CPU, Tunti reads photos **offline**.
+- If RAM is short it falls back to **gemma3:4b** by itself.
+- If the model loses itself in reasoning, Tunti retries with more room: the answer arrives.
 
-## 1.9.26 — 30 novembre 2026
+## 1.9.26 — 30 November 2026
 
-- **Impostazioni → Local models**: la sezione con i bottoni per scaricare e rimuovere i modelli.
-- Integrato il **projector immagini di NVIDIA** (mmproj).
-- Prima versione della visione locale con gemma3:4b.
+- **Settings → Local models**: the section with download and remove buttons.
+- Added NVIDIA's **image projector** (mmproj).
+- First local-vision implementation with gemma3:4b.
 
-## 1.9.25 — 30 novembre 2026
+## 1.9.25 — 30 November 2026
 
-- **Modelli locali dalle impostazioni**: download con avanzamento, rimozione, cartella dei modelli. L'installer resta leggero.
+- **Local models from Settings**: download with progress, removal, models folder. The installer stays light.
 
-## 1.9.24 — 30 novembre 2026
+## 1.9.24 — 30 November 2026
 
-- Aggiunto **NVIDIA Nemotron 3.5 Bolt E4B** come motore locale opzionale (3,4–5,8 GB), scaricabile a richiesta.
+- Added **NVIDIA Nemotron 3.5 Bolt E4B** as an optional local engine (3.4–5.8 GB), downloaded on demand.
 
-## 1.9.23 — 30 novembre 2026
+## 1.9.23 — 30 November 2026
 
-- **I bottoni dell'ufficio IA**: Pausa, Al lavoro, A casa. I lavoratori escono dalla scrivania, vanno a fumare o alla console, tornano.
-- **Qualità**: gli agenti usano prima i modelli gratuiti più forti e li tengono.
+- **AI office buttons**: Pause, Back to work, Go home. Workers leave their desks, go for a smoke or to the console, then come back.
+- **Quality**: agents prefer the strongest free models first and stick to them.
 
-## 1.9.22 — 30 novembre 2026
+## 1.9.22 — 30 November 2026
 
-- **Turni**: *«lavorate per 8 ore»* → gironi in background, un giro ogni 30–180 minuti.
-- **Tetti giornalieri** applicati davvero: 3 post, 20 follow, 15 like, 10 DM.
+- **Shifts**: *"work for 8 hours"* → background rounds, one every 30–180 minutes.
+- **Daily caps** really enforced: 3 posts, 20 follows, 15 likes, 10 DMs.
 
-## 1.9.21 — 29 novembre 2026
+## 1.9.21 — 29 November 2026
 
-- **L'ufficio lavora davvero sul telefono**: Alba guarda lo schermo prima e dopo, pubblica solo quello che chiedi.
-- Vietato seguire o mettere like ad account che non hai nominato.
+- **The office really works on the phone**: Alba looks at the screen before and after, posts only what you ask.
+- Following or liking accounts you did not name is forbidden.
 
-## 1.9.20 — 29 novembre 2026
+## 1.9.20 — 29 November 2026
 
-- Il **3D dell'ufficio** mostra anche il lavoro fatto sul telefono.
+- The **3D office** also shows the work done on the phone.
 
-## 1.9.19 — 29 novembre 2026
+## 1.9.19 — 29 November 2026
 
-- **Fix del blocco**: il motore locale non manda più in loop il turno.
-- **Stop** funziona subito; ogni servizio ha un limite di attesa.
-- Richieste tagliate sulla misura dei servizi gratuiti: niente più attese inutili.
+- **Freeze fix**: the local engine no longer loops the turn.
+- **Stop** works instantly; every service has a timeout.
+- Requests are trimmed to each free service's size limit: no more pointless waits.
 
-## 1.9.18 — 25 novembre 2026
+## 1.9.18 — 25 November 2026
 
-- **Attivazione automatica**: dopo l'accesso Tunti prende da solo il codice dell'account.
-- Controllo della lingua della risposta; Tunti dice di essere sviluppato a Barcellona.
+- **Automatic activation**: after signing in, Tunti fetches its licence from the account.
+- Response-language check; Tunti says it is built in Barcelona.
 
-## 1.9.16 — 24 novembre 2026
+## 1.9.16 — 24 November 2026
 
-- **Ufficio IA in 3D**: CEO Vera + 16 agenti in 4 reparti.
-- **find_businesses**: negozi reali da OpenStreetMap, con quello che manca (sito, contatti).
-- Controllo contro i dati inventati.
+- **3D AI office**: CEO Vera + 16 agents in 4 departments.
+- **find_businesses**: real businesses from OpenStreetMap, with what is missing (website, contacts).
+- Guard against invented data.
 
-## 1.9.14 — 24 novembre 2026
+## 1.9.14 — 24 November 2026
 
-- Strumento **longcat**: voce, immagini, foto che parlano, video.
+- **longcat** tool: voice, images, talking photos, video.
 
-## 1.9.13 — 24 novembre 2026
+## 1.9.13 — 24 November 2026
 
-- **Guarda con me** più veloce; lista delle lezioni da spuntare.
+- **Watch with me** is faster; list of lessons to tick off.
 
-## 1.9.12 — 23 novembre 2026
+## 1.9.12 — 23 November 2026
 
-- Telefono: pulsanti trovati anche con piccole differenze, tastiera chiusa da sola, codici e-mail.
+- Phone: buttons found even with small differences, keyboard closed automatically, email codes.
 
-## 1.9.11 — 23 novembre 2026
+## 1.9.11 — 23 November 2026
 
-- Aspetto premium (icone, vetro satinato); rispetto delle impostazioni di Windows per trasparenza e animazioni.
+- Premium look (icons, frosted glass); respects Windows transparency and animation settings.
 
-## 1.9.10 — 22 novembre 2026
+## 1.9.10 — 22 November 2026
 
-- Accesso anche con e-mail e password; profilo sul sito; licenza ricontrollata ogni 15 minuti.
+- Sign-in with email and password too; profile on the website; licence rechecked every 15 minutes.
 
-## 1.9.9 — 22 novembre 2026
+## 1.9.9 — 22 November 2026
 
-- Account Google + codice di attivazione legati dal server; piani Base e Pro.
+- Google account + activation code linked by the server; Base and Pro plans.
 
-## 1.9.8 — 22 novembre 2026
+## 1.9.8 — 22 November 2026
 
-- Telefono più rapido; primo account Tunti con accesso Google.
+- Faster phone; first Tunti account with Google sign-in.
 
-## 1.9.7 — 22 novembre 2026
+## 1.9.7 — 22 November 2026
 
-- Mouse di nuovo funzionante; l'AI online decide se rispondere o agire; scelta del modello migliore per lavoro.
+- Mouse working again; the online AI decides whether to answer or act; picks the best model for the job.
 
-## 1.9.5 — 20 novembre 2026
+## 1.9.5 — 20 November 2026
 
-- Grafica **Aurora Notturna** ovunque: app, telefono, Brain, sito, installer.
+- **Aurora Notturna** look everywhere: app, phone, Brain, website, installer.
 
-## 1.9.4 — 19 novembre 2026
+## 1.9.4 — 19 November 2026
 
-- Chiudere la finestra non interrompe più il lavoro; `write_file` protetto; oggetti dritti in Unreal; `unreal package`.
+- Closing the window no longer interrupts the work; `write_file` guarded; upright objects in Unreal; `unreal package`.
 
-## 1.9.0 — 18 novembre 2026
+## 1.9.0 — 18 November 2026
 
-- **Guarda con me** (guarda un video con te e prende appunti); protezione dei progetti altrui.
+- **Watch with me** (watches a video with you and takes notes); protection for other people's projects.
 
-## 1.8.2 — 17 novembre 2026
+## 1.8.2 — 17 November 2026
 
-- Licenza obbligatoria, prova di 7 giorni, exe protetto, EULA in tre lingue.
+- Licence mandatory, 7-day trial, protected executable, EULA in three languages.
 
-## 1.7.0 — 12 novembre 2026
+## 1.7.0 — 12 November 2026
 
-- **Prima Beta ufficiale**; nuovo dominio `tunti.freedev.app`.
+- **First public Beta**; new domain `tunti.freedev.app`.
 
 ---
 
-Le versioni precedenti (1.0 → 1.7) sono nella pagina Novità del sito.
+Older versions (1.0 → 1.7) are listed on the website's News page.
 
-Torna al **[README](../README.md)**
+Back to the **[README](../README.md)**

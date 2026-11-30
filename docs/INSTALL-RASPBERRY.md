@@ -1,29 +1,29 @@
-# Installare Tunti sul Raspberry Pi (Tunti Brain)
+# Install Tunti on a Raspberry Pi (Tunti Brain)
 
-**Tunti Brain** è il Tunti sempre acceso di casa: si chiama per nome, risponde a voce, vede con la telecamera, comanda i telefoni collegati e fa da ponte per l'app del telefono.
+**Tunti Brain** is the always-on assistant at home: call it by name, it answers by voice, sees through its camera, controls the phones plugged into it and acts as a bridge for the phone app.
 
-**Requisiti**
+**Requirements**
 
-| Voce | Minimo | Consigliato |
+| Item | Minimum | Recommended |
 |---|---|---|
-| Scheda | Raspberry Pi 4 (4 GB) | **Raspberry Pi 5 (8 GB)** |
-| Sistema | Raspberry Pi OS 64 bit (Bookworm o successivo) | Raspberry Pi OS 64 bit |
-| Scheda SD | 16 GB | 32 GB o un SSD USB |
-| Rete | Wi-Fi o Ethernet | Ethernet |
-| Extra | — | AI Camera (IMX500), microfono USB, cassa Bluetooth |
+| Board | Raspberry Pi 4 (4 GB) | **Raspberry Pi 5 (8 GB)** |
+| OS | Raspberry Pi OS 64-bit (Bookworm or newer) | Raspberry Pi OS 64-bit |
+| Storage | 16 GB SD card | 32 GB or a USB SSD |
+| Network | Wi-Fi or Ethernet | Ethernet |
+| Extras | — | AI Camera (IMX500), USB microphone, Bluetooth speaker |
 
 ---
 
-## 1. Scarica il pacchetto
+## 1. Download the package
 
-- Dal sito: <https://tunti.freedev.app> → **Scarica**
-- Diretto: [`Tunti-Raspberry-1.9.27.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-1.9.27.tar.gz)
+- From the website: <https://tunti.freedev.app> → **Download**
+- Direct: [`Tunti-Raspberry-1.9.27.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-1.9.27.tar.gz)
 
-Impronta: `0FE3E2D85BB93BD4768D124517D3B457707F3B6DA37CE65E1649DC0ECBA72091`
+Hash: `0FE3E2D85BB93BD4768D124517D3B457707F3B6DA37CE65E1649DC0ECBA72091`
 
-## 2. Copia e scompatta
+## 2. Copy and unpack
 
-Dalla tua scrivania al Raspberry (sostituisci `tunti.local` con l'indirizzo del tuo):
+From your computer to the Pi (replace `tunti.local` with your address):
 
 ```bash
 scp Tunti-Raspberry-1.9.27.tar.gz tunti@tunti.local:/tmp/
@@ -31,69 +31,69 @@ ssh tunti@tunti.local
 tar -xzf /tmp/Tunti-Raspberry-1.9.27.tar.gz -C ~
 ```
 
-## 3. Installa
+## 3. Install
 
 ```bash
 cd ~/tunti-raspberry
 ./install.sh
 ```
 
-Lo script:
+The script:
 
-- installa Node 22 in `~/node` (niente `sudo` per l'app);
-- crea `~/tunti-core` con il motore e i servizi systemd **utente**: `tunti-core`, `tunti-device`, `tunti-power-log`;
-- prepara `~/Tunti` (file condivisi) e `~/.tunti` (dati, chat, memoria);
-- lascia Tunti in ascolto sulla porta **20300**.
+- installs Node 22 into `~/node` (no `sudo` for the app);
+- creates `~/tunti-core` with the engine and **user** systemd services: `tunti-core`, `tunti-device`, `tunti-power-log`;
+- prepares `~/Tunti` (shared files) and `~/.tunti` (data, chats, memory);
+- leaves Tunti listening on port **20300**.
 
-## 4. Configurazione guidata (portale)
+## 4. Guided setup (portal)
 
-Al primo avvio il Brain apre un **portale di configurazione** (hotspot `Tunti-Setup-XXXX` se non c'è rete, poi pagina su `http://<ip-del-brain>/`):
+On first boot the Brain opens a **setup portal** (`Tunti-Setup-XXXX` hotspot when there is no network, then a page at `http://<brain-ip>/`):
 
-1. **Wi-Fi** (se non è già collegato via cavo)
-2. **Cassa Bluetooth** (facoltativo: la voce esce lì)
-3. **Licenza** — obbligatoria anche sul Brain: incolla il codice o accedi con il tuo account
+1. **Wi-Fi** (if not already wired)
+2. **Bluetooth speaker** (optional: the voice comes out there)
+3. **Licence** — required on the Brain too: paste the code or sign in with your account
 
-## 5. Voce e telecamera
+## 5. Voice and camera
 
-- La voce usa **Kokoro** (offline, voce italiana) oppure la voce neurale Edge, con Piper come riserva.
-- Per svegliarlo: dì **«Tunti»** (l'orecchio veloce ascolta la parola, poi parte la trascrizione precisa).
-- La telecamera si usa con la AI Camera: *«Tunti, guarda cosa c'è sul tavolo»*.
+- The voice uses **Kokoro** (offline, Italian voice), Edge neural voices as a first alternative, Piper as a fallback.
+- To wake it up, say **"Tunti"** (a fast Whisper ear listens for the word, then the accurate transcription starts).
+- The camera works with the AI Camera: *"Tunti, look at what's on the table"*.
 
-## Comandi utili
+## Useful commands
 
 ```bash
-~/tunti-device/tunti.sh status          # stato dei servizi
-~/tunti-device/tunti.sh restart         # riavvia tutto
-~/tunti-device/tunti.sh log             # log del device
-~/tunti-device/tunti.sh log-core        # log del motore
-~/tunti-device/tunti.sh restart-core    # solo il motore
+~/tunti-device/tunti.sh status          # service status
+~/tunti-device/tunti.sh restart         # restart everything
+~/tunti-device/tunti.sh log             # device log
+~/tunti-device/tunti.sh log-core        # engine log
+~/tunti-device/tunti.sh restart-core    # engine only
 ```
 
-La versione installata: `cat ~/tunti-core/VERSION`
+Installed version: `cat ~/tunti-core/VERSION`
 
-## Telefoni collegati al Brain
+## Phones plugged into the Brain
 
-Collega il telefono via USB al Raspberry (Android con *debug USB* attivo, iPhone con il ponte `mobilerun`), poi dillo a Tunti: *«guarda lo schermo del telefono»*, *«apri WhatsApp e scrivi a Marco»*.
+Connect the phone to the Raspberry over USB (Android with *USB debugging* on, iPhone through the `mobilerun` bridge), then tell Tunti: *"look at the phone screen"*, *"open WhatsApp and write to Marco"*.
 
-Tutti i comandi sul telefono richiedono che **tu li chieda**: Tunti non manda messaggi da solo.
+Every phone command requires that **you ask for it**: Tunti never sends messages on its own.
 
-## Aggiornamenti
+## Updates
 
-Il Brain si aggiorna in due modi:
+Two ways:
 
-1. dal PC, nella chat del Brain, chiedendo *«aggiornati»*;
-2. a mano: scarica il tar nuovo, scompattalo e riavvia il motore (vedi sopra).
+1. from the PC chat with the Brain: *"update yourself"*;
+2. manually: download the new tarball, unpack it and restart the engine (see above).
 
-## Problemi comuni
+## Troubleshooting
 
-| Sintomo | Cosa fare |
+| Symptom | What to do |
 |---|---|
-| Il servizio non parte | `~/tunti-device/tunti.sh log-core` e controlla la RAM libera. |
-| Non sente «Tunti» | Controlla il microfono USB (`arecord -l`) e il servizio `tunti-device`. |
-| La voce non esce | Cassa Bluetooth collegata? `bluetoothctl` → `connect`. |
-| Il Raspberry si spegne da solo | Alimentazione insufficiente: usa l'alimentatore ufficiale da 5 V 5 A, non la porta USB del PC. |
-| Il portale non si apre | `sudo systemctl status tunti-setup`, poi riprova su `http://<ip>/`. |
+| The service does not start | `~/tunti-device/tunti.sh log-core` and check free RAM. |
+| It doesn't hear "Tunti" | Check the USB microphone (`arecord -l`) and the `tunti-device` service. |
+| No voice output | Bluetooth speaker connected? `bluetoothctl` → `connect`. |
+| The Pi reboots by itself | Insufficient power: use the official 5 V 5 A supply, not a PC USB port. |
+| The portal doesn't open | `sudo systemctl status tunti-setup`, then retry `http://<ip>/`. |
 
 ---
 
-Torna al **[README](../README.md)** · Altre guide in **[docs/](.)**
+Back to the **[README](../README.md)** · More guides in **[docs/](.)**
