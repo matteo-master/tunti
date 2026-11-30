@@ -84,9 +84,6 @@ Guía completa, requisitos y problemas habituales: **[docs/es/INSTALL-WINDOWS.md
 </p>
 
 <p align="center">
-  <img src="assets/impostazioni-modelli.png" alt="Ajustes → Modelos locales" width="76%">
-</p>
-<p align="center">
   <sub><b>Ajustes → Modelos locales</b>: los modelos opcionales se descargan con un botón y se borran con un clic. El instalador sigue ligero.</sub>
 </p>
 

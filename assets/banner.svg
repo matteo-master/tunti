@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Tunti — assistente AI per Windows e Raspberry Pi">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Tunti — the AI assistant that works on your PC">
   <defs>
     <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#090c18"/>
@@ -36,17 +36,17 @@
   </g>
 
   <text x="188" y="148" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="76" font-weight="700" fill="#e8eefc" letter-spacing="-2">Tunti</text>
-  <text x="188" y="196" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="27" fill="#9aa8cf">L'assistente AI che lavora sul tuo PC</text>
-  <text x="188" y="238" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="20" fill="#6f7da8">Windows 10/11 · Raspberry Pi 5 · solo AI gratuite, senza chiavi</text>
+  <text x="188" y="196" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="27" fill="#9aa8cf">The AI assistant that works on your PC</text>
+  <text x="188" y="238" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="20" fill="#6f7da8">Windows 10/11 · Raspberry Pi 5 · free AI only, no API keys</text>
 
   <g font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="16" fill="#c9d4f2">
-    <rect x="188" y="262" width="132" height="34" rx="17" fill="#131b36" stroke="#243058"/>
-    <text x="206" y="284">ufficio IA 3D</text>
-    <rect x="330" y="262" width="150" height="34" rx="17" fill="#131b36" stroke="#243058"/>
-    <text x="348" y="284">telefono e Brain</text>
-    <rect x="490" y="262" width="160" height="34" rx="17" fill="#131b36" stroke="#243058"/>
-    <text x="508" y="284">motori locali</text>
+    <rect x="188" y="262" width="160" height="34" rx="17" fill="#131b36" stroke="#243058"/>
+    <text x="206" y="284">3D AI office</text>
+    <rect x="358" y="262" width="172" height="34" rx="17" fill="#131b36" stroke="#243058"/>
+    <text x="376" y="284">phone &amp; Brain</text>
+    <rect x="540" y="262" width="160" height="34" rx="17" fill="#131b36" stroke="#243058"/>
+    <text x="558" y="284">local models</text>
   </g>
 
-  <text x="1128" y="316" text-anchor="end" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="15" fill="#4d5a85">VOLTALUNA · Barcellona</text>
+  <text x="1128" y="316" text-anchor="end" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="15" fill="#4d5a85">VOLTALUNA · Barcelona</text>
 </svg>
