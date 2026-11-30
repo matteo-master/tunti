@@ -17,18 +17,18 @@
 ## 1. Download the package
 
 - From the website: <https://tunti.freedev.app> → **Download**
-- Direct: [`Tunti-Raspberry-1.9.29.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-1.9.29.tar.gz)
+- Direct: [`Tunti-Raspberry-1.9.30.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-1.9.30.tar.gz)
 
-Hash: `3BFA7C926F9A4D006DB0748E2712B14F3086D4AD066B532799D157D9FA9A4177`
+Hash: `E8ACE1E8437CF37980D915F8D2C28BDBE30594F664CBFF30FE779CBF5BADC599`
 
 ## 2. Copy and unpack
 
 From your computer to the Pi (replace `tunti.local` with your address):
 
 ```bash
-scp Tunti-Raspberry-1.9.29.tar.gz tunti@tunti.local:/tmp/
+scp Tunti-Raspberry-1.9.30.tar.gz tunti@tunti.local:/tmp/
 ssh tunti@tunti.local
-tar -xzf /tmp/Tunti-Raspberry-1.9.29.tar.gz -C ~
+tar -xzf /tmp/Tunti-Raspberry-1.9.30.tar.gz -C ~
 ```
 
 ## 3. Install

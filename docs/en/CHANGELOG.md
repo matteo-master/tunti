@@ -2,7 +2,7 @@
 
 Same entries as the website, in [tunti.freedev.app/novita.html](https://tunti.freedev.app/novita.html).
 
-## 1.9.29 — 30 November 2026
+## 1.9.30 — 30 November 2026
 
 - **Local vision works**: with the image projector (Q8, 0.5 GB) and Nemotron Bolt IQ3 on the CPU, Tunti reads photos **offline**.
 - If RAM is short it falls back to **gemma3:4b** by itself.
