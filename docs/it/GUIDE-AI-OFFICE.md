@@ -52,6 +52,8 @@ Prima di **ogni** azione sul telefono Tunti controlla i limiti del giorno:
 
 Si azzerano a mezzanotte. Oltre il tetto l'agente si ferma e scrive nel rapporto cosa resta per domani.
 
+**Lingua dell'ufficio**: in alto a destra nella pagina 3D c'è il selettore **IT / ES / EN**. Cambia le etichette di tutta la pagina (Ordine, Squadra, Lavori, Attività e i tre bottoni) e ricorda la scelta per quell'ufficio: anche i rapporti e i messaggi della CEO la seguono.
+
 ## I tre bottoni della pagina 3D
 
 | Bottone | Cosa fa |

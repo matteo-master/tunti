@@ -52,6 +52,8 @@ Before **every** phone action, Tunti checks the daily limits:
 
 They reset at midnight. Past a cap the agent stops and writes in the report what is left for tomorrow.
 
+**Language of the office**: in the top right of the 3D page there is an **IT / ES / EN** selector. It changes the labels of the whole page (Order, Team, Work, Activity and the three buttons) and remembers the choice for that office: also the reports and the CEO's messages follow it.
+
 ## The three buttons on the 3D page
 
 | Button | What it does |

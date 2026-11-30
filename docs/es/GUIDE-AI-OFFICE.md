@@ -52,6 +52,8 @@ Antes de **cada** acción en el teléfono Tunti comprueba los límites del día:
 
 Se reinician a medianoche. Al pasar el tope el agente se para y escribe en el informe qué queda para mañana.
 
+**Idioma de la oficina**: arriba a la derecha de la página 3D está el selector **IT / ES / EN**. Cambia las etiquetas de toda la página (Orden, Equipo, Trabajos, Actividad y los tres botones) y recuerda la elección para esa oficina: también los informes y los mensajes de la CEO la siguen.
+
 ## Los tres botones de la página 3D
 
 | Botón | Qué hace |
