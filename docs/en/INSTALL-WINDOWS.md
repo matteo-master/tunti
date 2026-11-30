@@ -76,4 +76,4 @@ To check manually: *Settings → Updates*.
 
 ---
 
-Back to the **[README](../README.md)** · More guides in **[docs/](.)**
+Back to the **[README](../../README.en.md)** · More guides in **[docs/en](.)**

@@ -43,4 +43,4 @@ The firmware ships with Tunti and updates from the chat: ask *"update the Face"*
 
 ---
 
-Back to the **[README](../README.md)** · More guides in **[docs/](.)**
+Back to the **[README](../../README.en.md)** · More guides in **[docs/en](.)**

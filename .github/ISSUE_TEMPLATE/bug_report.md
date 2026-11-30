@@ -1,5 +1,7 @@
 # Report a problem
 
+You can write in **English, Italian or Spanish**.
+
 Thanks for helping make Tunti better. Before opening a report, check the [FAQ](https://github.com/matteomastropasqua001-ui/tunti-docs/blob/main/docs/FAQ.md).
 
 ## What to include

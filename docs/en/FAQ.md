@@ -87,4 +87,4 @@ Open an [issue](https://github.com/matteomastropasqua001-ui/tunti-docs/issues) i
 
 ---
 
-Back to the **[README](../README.md)** · More guides in **[docs/](.)**
+Back to the **[README](../../README.en.md)** · More guides in **[docs/en](.)**

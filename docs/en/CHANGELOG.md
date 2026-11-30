@@ -114,4 +114,4 @@ Same entries as the website, in [tunti.freedev.app/novita.html](https://tunti.fr
 
 Older versions (1.0 → 1.7) are listed on the website's News page.
 
-Back to the **[README](../README.md)**
+Back to the **[README](../../README.en.md)**

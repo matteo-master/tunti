@@ -6,7 +6,9 @@ Grazie per aiutarci a tenere Tunti sicuro.
 
 **Non aprire una issue pubblica** per un problema di sicurezza.
 
-Scrivi dal sito <https://tunti.freedev.app> (canale privato) indicando:
+You can write in **English, Italian or Spanish**.
+
+Write through the website <https://tunti.freedev.app> (private channel) including:
 
 - cosa hai trovato e come si riproduce;
 - versione di Tunti e sistema;

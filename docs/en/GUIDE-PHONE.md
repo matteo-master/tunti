@@ -50,4 +50,4 @@ In the **AI office**, **Alba** (social media) can use the phone: you prepare the
 
 ---
 
-Back to the **[README](../README.md)** · More guides in **[docs/](.)**
+Back to the **[README](../../README.en.md)** · More guides in **[docs/en](.)**

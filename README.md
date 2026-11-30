@@ -1,6 +1,12 @@
 # Tunti
 
 <p align="center">
+  <a href="README.md"><img alt="English" src="https://img.shields.io/badge/EN-English-5eead4?style=flat-square&labelColor=0d1226"></a>
+  <a href="README.it.md"><img alt="Italiano" src="https://img.shields.io/badge/IT-Italiano-82f53b?style=flat-square&labelColor=0d1226"></a>
+  <a href="README.es.md"><img alt="Español" src="https://img.shields.io/badge/ES-Espa%C3%B1ol-fb7185?style=flat-square&labelColor=0d1226"></a>
+</p>
+
+<p align="center">
   <img src="assets/banner.svg" alt="Tunti — the AI assistant that works on your PC" width="100%">
 </p>
 
@@ -63,7 +69,7 @@ On Windows, to verify: `Get-FileHash .\Tunti-Setup-1.9.27.exe -Algorithm SHA256`
 2. **Install** and open Tunti. On first launch it asks for a licence: you get an automatic **7-day trial**, or you activate a code.
 3. **Sign in** with your account (email or Google) from the website: Tunti picks up the licence for your plan automatically.
 
-Full guide, requirements and troubleshooting: **[docs/INSTALL-WINDOWS.md](docs/INSTALL-WINDOWS.md)** · For the Raspberry: **[docs/INSTALL-RASPBERRY.md](docs/INSTALL-RASPBERRY.md)**
+Full guide, requirements and troubleshooting: **[docs/INSTALL-WINDOWS.md](docs/en/INSTALL-WINDOWS.md)** · For the Raspberry: **[docs/INSTALL-RASPBERRY.md](docs/en/INSTALL-RASPBERRY.md)**
 
 ---
 
@@ -92,7 +98,7 @@ Give it an order — *"office, find 20 restaurants in Gràcia with no website an
 - **Real daily caps** so accounts don't get blocked: **3 posts, 20 follows, 15 likes, 10 DMs per day**, checked before every action.
 - **Buttons** on the 3D page: **Pause** (workers leave their desks — cigarette, snack, console), **Back to work**, **Go home** (end of shift).
 
-Guide: **[docs/GUIDE-AI-OFFICE.md](docs/GUIDE-AI-OFFICE.md)**
+Guide: **[docs/GUIDE-AI-OFFICE.md](docs/en/GUIDE-AI-OFFICE.md)**
 
 ---
 
@@ -106,7 +112,7 @@ Tunti works **without** downloading anything. If you want a brain of your own, *
 | **Image projector** (Q8) | 0.5 GB | lets Bolt **see photos**, offline |
 | **gemma3:4b** (Ollama) | 3.4 GB | lighter local vision alternative |
 
-Everything can be removed with one click: the installer stays light. RAM requirements: **[docs/LOCAL-MODELS.md](docs/LOCAL-MODELS.md)**
+Everything can be removed with one click: the installer stays light. RAM requirements: **[docs/LOCAL-MODELS.md](docs/en/LOCAL-MODELS.md)**
 
 ---
 
@@ -117,7 +123,7 @@ Everything can be removed with one click: the installer stays light. RAM require
 - **Licence**: a signed code (Ed25519). Without one Tunti won't start — a deliberate choice against piracy.
 - Payments: Gumroad (Paddle pending approval).
 
-Details: **[docs/ACCOUNT-AND-LICENCES.md](docs/ACCOUNT-AND-LICENCES.md)** · Terms of use: **[docs/LICENSE.md](docs/LICENSE.md)**
+Details: **[docs/ACCOUNT-AND-LICENCES.md](docs/en/ACCOUNT-AND-LICENCES.md)** · Terms of use: **[docs/LICENSE.md](docs/en/LICENSE.md)**
 
 ---
 
@@ -125,14 +131,14 @@ Details: **[docs/ACCOUNT-AND-LICENCES.md](docs/ACCOUNT-AND-LICENCES.md)** · Ter
 
 | Guide | Contents |
 |---|---|
-| [Install on Windows](docs/INSTALL-WINDOWS.md) | requirements, SmartScreen, licence, updates, uninstall |
-| [Install on a Raspberry](docs/INSTALL-RASPBERRY.md) | tarball, `install.sh`, services, setup portal, the Brain |
-| [AI office](docs/GUIDE-AI-OFFICE.md) | orders, shifts, caps, buttons, reports |
-| [Phone](docs/GUIDE-PHONE.md) | web app, QR, phone commands, controlling your phone |
-| [Brain and Face](docs/GUIDE-BRAIN-AND-FACE.md) | voice, camera, ESP32 screen, away from home |
-| [Local models](docs/LOCAL-MODELS.md) | Bolt, projector, gemma3, RAM, downloads |
-| [FAQ](docs/FAQ.md) | common questions and problems |
-| [Changelog](docs/CHANGELOG.md) | what changed, version by version |
+| [Install on Windows](docs/en/INSTALL-WINDOWS.md) | requirements, SmartScreen, licence, updates, uninstall |
+| [Install on a Raspberry](docs/en/INSTALL-RASPBERRY.md) | tarball, `install.sh`, services, setup portal, the Brain |
+| [AI office](docs/en/GUIDE-AI-OFFICE.md) | orders, shifts, caps, buttons, reports |
+| [Phone](docs/en/GUIDE-PHONE.md) | web app, QR, phone commands, controlling your phone |
+| [Brain and Face](docs/en/GUIDE-BRAIN-AND-FACE.md) | voice, camera, ESP32 screen, away from home |
+| [Local models](docs/en/LOCAL-MODELS.md) | Bolt, projector, gemma3, RAM, downloads |
+| [FAQ](docs/en/FAQ.md) | common questions and problems |
+| [Changelog](docs/en/CHANGELOG.md) | what changed, version by version |
 
 ---
 
@@ -148,7 +154,7 @@ Details: **[docs/ACCOUNT-AND-LICENCES.md](docs/ACCOUNT-AND-LICENCES.md)** · Ter
 
 **Mac or Linux?** Today Windows 10/11 and Raspberry Pi OS. The engine is Node/Electron; other systems are not officially supported.
 
-More answers: **[docs/FAQ.md](docs/FAQ.md)**
+More answers: **[docs/FAQ.md](docs/en/FAQ.md)**
 
 ---
 

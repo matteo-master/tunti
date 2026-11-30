@@ -49,4 +49,4 @@ Tunti stops working and shows the activation screen. It **deletes nothing**: cha
 
 ---
 
-Back to the **[README](../README.md)** · More guides in **[docs/](.)**
+Back to the **[README](../../README.en.md)** · More guides in **[docs/en](.)**
