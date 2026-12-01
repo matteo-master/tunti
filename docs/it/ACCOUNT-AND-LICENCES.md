@@ -10,7 +10,7 @@
 
 Puoi usare Tunti con un **account** (email e password, oppure Google) creato dal sito:
 
-1. Vai su <https://tunti.freedev.app> → **Profilo / Accedi**
+1. Vai su <https://tunti.eu> → **Profilo / Accedi**
 2. Registrati, oppure entra con Google
 3. Torna in Tunti e accedi: la licenza del tuo piano arriva da sola
 

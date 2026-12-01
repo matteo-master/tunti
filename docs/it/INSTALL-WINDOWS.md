@@ -14,7 +14,7 @@
 
 ## 1. Scarica
 
-- Dal sito: <https://tunti.freedev.app> → **Download**
+- Dal sito: <https://tunti.eu> → **Download**
 - Oppure direttamente: [`Tunti-Setup-1.9.30.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-1.9.30.exe) (1,69 GB)
 
 Controlla l'impronta (facoltativo ma consigliato):

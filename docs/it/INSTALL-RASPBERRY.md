@@ -16,7 +16,7 @@
 
 ## 1. Scarica il pacchetto
 
-- Dal sito: <https://tunti.freedev.app> → **Download**
+- Dal sito: <https://tunti.eu> → **Download**
 - Diretto: [`Tunti-Raspberry-1.9.30.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-1.9.30.tar.gz)
 
 Impronta: `E8ACE1E8437CF37980D915F8D2C28BDBE30594F664CBFF30FE779CBF5BADC599`

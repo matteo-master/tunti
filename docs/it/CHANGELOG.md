@@ -1,6 +1,6 @@
 # Novità, versione per versione
 
-Le stesse voci che trovi sul sito, in [tunti.freedev.app/novita.html](https://tunti.freedev.app/novita.html).
+Le stesse voci che trovi sul sito, in [tunti.eu/novita.html](https://tunti.eu/novita.html).
 
 ## 1.9.30 — 30 novembre 2026
 
@@ -108,7 +108,7 @@ Le stesse voci che trovi sul sito, in [tunti.freedev.app/novita.html](https://tu
 
 ## 1.7.0 — 12 novembre 2026
 
-- **Prima Beta pubblica**; nuovo dominio `tunti.freedev.app`.
+- **Prima Beta pubblica**; nuovo dominio `tunti.eu`.
 
 ---
 

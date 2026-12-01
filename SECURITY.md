@@ -8,7 +8,7 @@ Grazie per aiutarci a tenere Tunti sicuro.
 
 You can write in **English, Italian or Spanish**.
 
-Write through the website <https://tunti.freedev.app> (private channel) including:
+Write through the website <https://tunti.eu> (private channel) including:
 
 - cosa hai trovato e come si riproduce;
 - versione di Tunti e sistema;

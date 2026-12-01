@@ -1,6 +1,6 @@
 # Novedades, versión por versión
 
-Las mismas entradas que hay en la web, en [tunti.freedev.app/novita.html](https://tunti.freedev.app/novita.html).
+Las mismas entradas que hay en la web, en [tunti.eu/novita.html](https://tunti.eu/novita.html).
 
 ## 1.9.30 — 30 de noviembre de 2026
 
@@ -108,7 +108,7 @@ Las mismas entradas que hay en la web, en [tunti.freedev.app/novita.html](https:
 
 ## 1.7.0 — 12 de noviembre de 2026
 
-- **Primera Beta pública**; nuevo dominio `tunti.freedev.app`.
+- **Primera Beta pública**; nuevo dominio `tunti.eu`.
 
 ---
 

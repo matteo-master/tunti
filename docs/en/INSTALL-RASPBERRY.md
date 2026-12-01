@@ -16,7 +16,7 @@
 
 ## 1. Download the package
 
-- From the website: <https://tunti.freedev.app> → **Download**
+- From the website: <https://tunti.eu> → **Download**
 - Direct: [`Tunti-Raspberry-1.9.30.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-1.9.30.tar.gz)
 
 Hash: `E8ACE1E8437CF37980D915F8D2C28BDBE30594F664CBFF30FE779CBF5BADC599`

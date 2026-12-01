@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://tunti.freedev.app"><img alt="Web" src="https://img.shields.io/badge/web-tunti.freedev.app-82f53b?style=for-the-badge&labelColor=0d1226"></a>
+  <a href="https://tunti.eu"><img alt="Web" src="https://img.shields.io/badge/web-tunti.eu-82f53b?style=for-the-badge&labelColor=0d1226"></a>
   <a href="https://huggingface.co/datasets/masterbudz01/tunti"><img alt="Descarga" src="https://img.shields.io/badge/descarga-Hugging%20Face-5eead4?style=for-the-badge&labelColor=0d1226"></a>
   <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-1.9.30%20Beta-a78bfa?style=for-the-badge&labelColor=0d1226">
   <img alt="Plataformas" src="https://img.shields.io/badge/Windows%2010%2F11%20%C2%B7%20Raspberry%20Pi%205-fb7185?style=for-the-badge&labelColor=0d1226">
@@ -185,6 +185,6 @@ Más respuestas: **[docs/es/FAQ.md](docs/es/FAQ.md)**
 ---
 
 <p align="center">
-  <b>VOLTALUNA</b> · Desarrollado en Barcelona · <a href="https://tunti.freedev.app">tunti.freedev.app</a><br>
+  <b>VOLTALUNA</b> · Desarrollado en Barcelona · <a href="https://tunti.eu">tunti.eu</a><br>
   <sub>Este repositorio contiene solo documentación, imágenes y enlaces: ningún código del proyecto, ningún instalador.</sub>
 </p>

@@ -4,7 +4,7 @@ Questo è il testo della licenza d'uso (EULA) di Tunti, in italiano, spagnolo e 
 Scaricando o installando Tunti accetti questi termini.
 
 - Titolari: **Matteo Mastropasqua** e **Samantha Mercado** (fondatori di VOLTALUNA)
-- Sito: <https://tunti.freedev.app>
+- Sito: <https://tunti.eu>
 
 ---
 TUNTI - LICENZA D'USO / LICENCIA DE USO / END USER LICENCE AGREEMENT
@@ -14,7 +14,7 @@ Copyright (c) 2026 Matteo Mastropasqua and Samantha Mercado, founders of VOLTALU
 All rights reserved. Tutti i diritti riservati. Todos los derechos reservados.
 
 Tunti, Tunti Brain, Tunti Face, the Tunti name and logo, and VOLTALUNA are the property of their authors.
-Website: https://tunti.freedev.app
+Website: https://tunti.eu
 
 ================================================================================
 ITALIANO

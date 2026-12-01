@@ -10,7 +10,7 @@
 
 Puedes usar Tunti con una **cuenta** (email y contraseña, o Google) creada desde la web:
 
-1. Ve a <https://tunti.freedev.app> → **Perfil / Entrar**
+1. Ve a <https://tunti.eu> → **Perfil / Entrar**
 2. Regístrate, o entra con Google
 3. Vuelve a Tunti y entra: la licencia de tu plan llega sola
 

@@ -1,6 +1,6 @@
 # Changelog
 
-Same entries as the website, in [tunti.freedev.app/novita.html](https://tunti.freedev.app/novita.html).
+Same entries as the website, in [tunti.eu/novita.html](https://tunti.eu/novita.html).
 
 ## 1.9.30 — 30 November 2026
 
@@ -108,7 +108,7 @@ Same entries as the website, in [tunti.freedev.app/novita.html](https://tunti.fr
 
 ## 1.7.0 — 12 November 2026
 
-- **First public Beta**; new domain `tunti.freedev.app`.
+- **First public Beta**; new domain `tunti.eu`.
 
 ---
 

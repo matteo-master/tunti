@@ -14,7 +14,7 @@
 
 ## 1. Descarga
 
-- Desde la web: <https://tunti.freedev.app> → **Descargar**
+- Desde la web: <https://tunti.eu> → **Descargar**
 - O directamente: [`Tunti-Setup-1.9.30.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-1.9.30.exe) (1,69 GB)
 
 Comprueba la huella (opcional pero recomendable):
