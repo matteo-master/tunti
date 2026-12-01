@@ -176,6 +176,8 @@ Más respuestas: **[docs/es/FAQ.md](docs/es/FAQ.md)**
 
 ---
 
+- **Código de la web**: las páginas de <https://tunti.eu> están en [matteo-master/tunti-site](https://github.com/matteo-master/tunti-site) y Hostinger las publica en cada push.
+
 ## Estado del proyecto
 
 - **Versión**: 1.9.30 Beta (30 de noviembre de 2026).

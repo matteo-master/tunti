@@ -159,6 +159,8 @@ More answers: **[docs/FAQ.md](docs/en/FAQ.md)**
 
 ---
 
+- **Website source**: the pages of <https://tunti.eu> live in [matteo-master/tunti-site](https://github.com/matteo-master/tunti-site) and are deployed automatically by Hostinger on every push.
+
 ## Project status
 
 - **Version**: 1.9.30 Beta (30 November 2026).

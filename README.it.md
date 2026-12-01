@@ -176,6 +176,8 @@ Altre risposte: **[docs/it/FAQ.md](docs/it/FAQ.md)**
 
 ---
 
+- **Sorgente del sito**: le pagine di <https://tunti.eu> stanno in [matteo-master/tunti-site](https://github.com/matteo-master/tunti-site) e vengono pubblicate da Hostinger a ogni push.
+
 ## Stato del progetto
 
 - **Versione**: 1.9.30 Beta (30 novembre 2026).
