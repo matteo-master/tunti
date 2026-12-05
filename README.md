@@ -173,3 +173,7 @@ More answers: **[docs/FAQ.md](docs/en/FAQ.md)**
   <b>VOLTALUNA</b> · Built in Barcelona · <a href="https://tunti.eu">tunti.eu</a><br>
   <sub>This repository contains documentation, images and download links only: no project source code, no installers.</sub>
 </p>
+
+## Version 1.9.60
+
+Z-Image and Wan 2.2 can be installed locally in settings on compatible PCs; an optional Wan Q4 model is available. Tested local videos are short (480x480, about one second). The MiniMax M4 Tokenator preset requires your own key and has a limited free allowance.
