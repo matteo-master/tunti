@@ -18,7 +18,7 @@
 <p align="center">
   <a href="https://tunti.eu"><img alt="Sito" src="https://img.shields.io/badge/sito-tunti.eu-82f53b?style=for-the-badge&labelColor=0d1226"></a>
   <a href="https://huggingface.co/datasets/masterbudz01/tunti"><img alt="Download" src="https://img.shields.io/badge/download-Hugging%20Face-5eead4?style=for-the-badge&labelColor=0d1226"></a>
-  <img alt="Versione" src="https://img.shields.io/badge/versione-1.9.30%20Beta-a78bfa?style=for-the-badge&labelColor=0d1226">
+  <img alt="Versione" src="https://img.shields.io/badge/versione-1.9.60%20Beta-a78bfa?style=for-the-badge&labelColor=0d1226">
   <img alt="Piattaforme" src="https://img.shields.io/badge/Windows%2010%2F11%20%C2%B7%20Raspberry%20Pi%205-fb7185?style=for-the-badge&labelColor=0d1226">
 </p>
 
@@ -46,18 +46,18 @@ C'è anche l'**app del telefono** (una PWA servita dal PC o dal Brain) e una **c
 
 | Cosa | File | Note |
 |---|---|---|
-| **Tunti per PC** | [`Tunti-Setup-1.9.30.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-1.9.30.exe) | Windows 10/11 a 64 bit · **1,69 GB** (include il motore offline) |
-| **Tunti Brain** | [`Tunti-Raspberry-1.9.30.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-1.9.30.tar.gz) | Raspberry Pi 5 · Raspberry Pi OS 64 bit |
+| **Tunti per PC** | [`Tunti-Setup-1.9.60.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-1.9.60.exe) | Windows 10/11 a 64 bit · **1,70 GB** (include il motore offline) |
+| **Tunti Brain** | [`Tunti-Raspberry-1.9.60.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-1.9.60.tar.gz) | Raspberry Pi 5 · Raspberry Pi OS 64 bit |
 | Aggiornamenti | [`update.json`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/update.json) | Feed firmato: Tunti si aggiorna da solo |
 
-Impronte della versione **1.9.30**:
+Impronte della versione **1.9.60**:
 
 ```
-Tunti-Setup-1.9.30.exe        SHA-256  B36A5A46E4E68869754193C36AE480452A5E9A46646426AD934E45BE78D16B84
-Tunti-Raspberry-1.9.30.tar.gz SHA-256  E8ACE1E8437CF37980D915F8D2C28BDBE30594F664CBFF30FE779CBF5BADC599
+Tunti-Setup-1.9.60.exe        SHA-256  2F213687A3FCFDB7613532932A93AE2598796A48788879700942D7611B84ACA2
+Tunti-Raspberry-1.9.60.tar.gz SHA-256  FEE430B5869685D32D3C13BA356A19F82FD810C97245E38287C3AEA9CBDEC547
 ```
 
-Su Windows, per verificare: `Get-FileHash .\Tunti-Setup-1.9.30.exe -Algorithm SHA256`
+Su Windows, per verificare: `Get-FileHash .\Tunti-Setup-1.9.60.exe -Algorithm SHA256`
 
 > I file stanno su **Hugging Face** (link sopra) e sul sito. In questa repository **non ci sono binari**: solo documentazione e immagini.
 
@@ -65,7 +65,7 @@ Su Windows, per verificare: `Get-FileHash .\Tunti-Setup-1.9.30.exe -Algorithm SH
 
 ## Installazione in tre passi
 
-1. **Scarica** `Tunti-Setup-1.9.30.exe` e aprilo. Windows mostra l'avviso SmartScreen (l'app non ha un certificato a pagamento): *Ulteriori informazioni → Esegui comunque*.
+1. **Scarica** `Tunti-Setup-1.9.60.exe` e aprilo. Windows mostra l'avviso SmartScreen (l'app non ha un certificato a pagamento): *Ulteriori informazioni → Esegui comunque*.
 2. **Installa** e apri Tunti. Al primo avvio chiede la licenza: hai **7 giorni di prova** automatici, oppure attivi un codice.
 3. **Accedi** con il tuo account (email o Google) dal sito: Tunti prende da solo la licenza del tuo piano.
 
@@ -180,7 +180,7 @@ Altre risposte: **[docs/it/FAQ.md](docs/it/FAQ.md)**
 
 ## Stato del progetto
 
-- **Versione**: 1.9.30 Beta (30 novembre 2026).
+- **Versione**: 1.9.60 Beta (6 dicembre 2026).
 - **Aggiornamenti**: automatici e firmati (Hugging Face → sito → download server).
 - **Bug e proposte**: apri una [issue](https://github.com/matteo-master/tunti/issues) con la versione e cosa è successo. I log sono in `%APPDATA%\Tunti\logs` (le chiavi sono mascherate da sole).
 
