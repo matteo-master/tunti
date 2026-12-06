@@ -19,7 +19,7 @@
   <a href="https://tunti.eu"><img alt="Website" src="https://img.shields.io/badge/website-tunti.eu-82f53b?style=for-the-badge&labelColor=0d1226"></a>
   <a href="https://huggingface.co/datasets/masterbudz01/tunti"><img alt="Download" src="https://img.shields.io/badge/download-Hugging%20Face-5eead4?style=for-the-badge&labelColor=0d1226"></a>
   <a href="https://github.com/matteo-master/tunti"><img alt="Repository" src="https://img.shields.io/badge/repo-matteo--master%2Ftunti-5eead4?style=for-the-badge&labelColor=0d1226"></a>
-  <img alt="Version" src="https://img.shields.io/badge/version-1.9.60%20Beta-a78bfa?style=for-the-badge&labelColor=0d1226">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.9.61%20Beta-a78bfa?style=for-the-badge&labelColor=0d1226">
   <img alt="Platforms" src="https://img.shields.io/badge/Windows%2010%2F11%20%C2%B7%20Raspberry%20Pi%205-fb7185?style=for-the-badge&labelColor=0d1226">
 </p>
 
@@ -47,18 +47,18 @@ There is also a **phone app** (a PWA served by the PC or the Brain) and a **USB 
 
 | What | File | Notes |
 |---|---|---|
-| **Tunti for PC** | [`Tunti-Setup-1.9.60.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-1.9.60.exe) | Windows 10/11 64-bit · **1.70 GB** (includes the offline engine) |
-| **Tunti Brain** | [`Tunti-Raspberry-1.9.60.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-1.9.60.tar.gz) | Raspberry Pi 5 · Raspberry Pi OS 64-bit |
+| **Tunti for PC** | [`Tunti-Setup-1.9.61.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-1.9.61.exe) | Windows 10/11 64-bit · **1.70 GB** (includes the offline engine) |
+| **Tunti Brain** | [`Tunti-Raspberry-1.9.61.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-1.9.61.tar.gz) | Raspberry Pi 5 · Raspberry Pi OS 64-bit |
 | Updates | [`update.json`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/update.json) | Signed feed: Tunti updates itself |
 
-Checksums for version **1.9.60**:
+Checksums for version **1.9.61**:
 
 ```
-Tunti-Setup-1.9.60.exe        SHA-256  2F213687A3FCFDB7613532932A93AE2598796A48788879700942D7611B84ACA2
-Tunti-Raspberry-1.9.60.tar.gz SHA-256  FEE430B5869685D32D3C13BA356A19F82FD810C97245E38287C3AEA9CBDEC547
+Tunti-Setup-1.9.61.exe        SHA-256  760B491486C979E473C7821BCBE8A57D9EF14892B9D4395AF6F3E8C1951552DA
+Tunti-Raspberry-1.9.61.tar.gz SHA-256  717163E3A678B867F801F78809AFAB0C23C34662FEA63B74981142A9BA730EC2
 ```
 
-On Windows, to verify: `Get-FileHash .\Tunti-Setup-1.9.60.exe -Algorithm SHA256`
+On Windows, to verify: `Get-FileHash .\Tunti-Setup-1.9.61.exe -Algorithm SHA256`
 
 > Builds are hosted on **Hugging Face** (links above) and on the website. This repository contains **no binaries**: only documentation and images.
 
@@ -66,7 +66,7 @@ On Windows, to verify: `Get-FileHash .\Tunti-Setup-1.9.60.exe -Algorithm SHA256`
 
 ## Install in three steps
 
-1. **Download** `Tunti-Setup-1.9.60.exe` and run it. Windows shows the SmartScreen warning (the app has no paid code-signing certificate): *More info → Run anyway*.
+1. **Download** `Tunti-Setup-1.9.61.exe` and run it. Windows shows the SmartScreen warning (the app has no paid code-signing certificate): *More info → Run anyway*.
 2. **Install** and open Tunti. On first launch it asks for a licence: you get an automatic **7-day trial**, or you activate a code.
 3. **Sign in** with your account (email or Google) from the website: Tunti picks up the licence for your plan automatically.
 
@@ -163,7 +163,7 @@ More answers: **[docs/FAQ.md](docs/en/FAQ.md)**
 
 ## Project status
 
-- **Version**: 1.9.60 Beta (6 December 2026).
+- **Version**: 1.9.61 Beta (6 December 2026).
 - **Updates**: automatic and signed (Hugging Face → website → download server).
 - **Bugs and ideas**: open an [issue](https://github.com/matteo-master/tunti/issues) with your version and what happened. Logs are in `%APPDATA%\Tunti\logs` (keys are masked automatically).
 
@@ -174,6 +174,10 @@ More answers: **[docs/FAQ.md](docs/en/FAQ.md)**
   <sub>This repository contains documentation, images and download links only: no project source code, no installers.</sub>
 </p>
 
-## Version 1.9.60
+## Version 1.9.61
 
 Z-Image and Wan 2.2 can be installed locally in settings on compatible PCs; an optional Wan Q4 model is available. Tested local videos are short (480x480, about one second). The MiniMax M4 Tokenator preset requires your own key and has a limited free allowance.
+
+## Version 1.9.61
+
+Search settings to find an option and open its tab directly.
