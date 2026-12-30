@@ -17,7 +17,7 @@
 ## 1. Descarga el paquete
 
 - Desde la web: <https://tunti.eu> → **Descargar**
-- Directo: [`Tunti-Raspberry-2.0.0.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-2.0.0.tar.gz)
+- Directo: [`Tunti-Raspberry-2.0.1.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-2.0.1.tar.gz)
 
 Huella: `717163E3A678B867F801F78809AFAB0C23C34662FEA63B74981142A9BA730EC2`
 
@@ -26,9 +26,9 @@ Huella: `717163E3A678B867F801F78809AFAB0C23C34662FEA63B74981142A9BA730EC2`
 De tu ordenador a la Pi (sustituye `tunti.local` por tu dirección):
 
 ```bash
-scp Tunti-Raspberry-2.0.0.tar.gz tunti@tunti.local:/tmp/
+scp Tunti-Raspberry-2.0.1.tar.gz tunti@tunti.local:/tmp/
 ssh tunti@tunti.local
-tar -xzf /tmp/Tunti-Raspberry-2.0.0.tar.gz -C ~
+tar -xzf /tmp/Tunti-Raspberry-2.0.1.tar.gz -C ~
 ```
 
 ## 3. Instala
