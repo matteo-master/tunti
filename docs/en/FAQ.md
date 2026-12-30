@@ -15,7 +15,7 @@ It answers in English, Italian and Spanish, and follows the language you write i
 Windows 10/11 64-bit and Raspberry Pi (Brain). The engine is Node/Electron: other systems are not officially supported.
 
 **Where do my data go?**
-They stay on your PC in `%APPDATA%\Tunti` (chats, memory, settings). Online AI services only receive the text of your request. No server of ours in between.
+Chats, memory and settings are saved on your PC in `%APPDATA%\Tunti`. To answer, online AI services receive your messages and whatever a job needs: files, photos, parts of the chat and memory, and screenshots when Tunti looks at the screen. Free ones may use them to improve their models, so do not share personal or confidential data. These requests do not go through a server of ours.
 
 **Can Tunti delete my files?**
 It only changes files when you ask it to, and it keeps a **daily backup** before modifying anything. Computer control (clicks, keys) is **off** by default, requires permission per chat, and has a `Ctrl+Alt+Esc` kill switch.

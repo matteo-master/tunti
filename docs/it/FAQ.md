@@ -15,7 +15,7 @@ Risponde in italiano, spagnolo e inglese, e segue la lingua in cui scrivi. L'int
 Windows 10/11 a 64 bit e Raspberry Pi (Brain). Il motore è Node/Electron: altri sistemi non sono supportati ufficialmente.
 
 **I miei dati dove finiscono?**
-Restano sul tuo PC in `%APPDATA%\Tunti` (chat, memoria, impostazioni). Le AI online ricevono solo il testo della richiesta. Nessun server nostro in mezzo.
+Chat, memoria e impostazioni sono salvate sul tuo PC in `%APPDATA%\Tunti`. Per rispondere, le AI online ricevono i tuoi messaggi e quello che serve al lavoro: file, foto, parti della chat e della memoria, e schermate quando Tunti guarda lo schermo. Quelle gratuite possono usarli per migliorare i loro modelli: non condividere dati personali o riservati. Queste richieste non passano da un nostro server.
 
 **Tunti può cancellare i miei file?**
 Cambia i file solo quando glielo chiedi e tiene una **copia di sicurezza** giornaliera prima di modificare. Il controllo del computer (clic, tasti) è **spento** di default, richiede permesso per ogni chat e ha il freno `Ctrl+Alt+Esc`.

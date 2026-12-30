@@ -149,7 +149,7 @@ Details: **[docs/ACCOUNT-AND-LICENCES.md](docs/en/ACCOUNT-AND-LICENCES.md)** · 
 
 **Does it need internet?** For the online AI, yes — they are free services. With the local models downloaded and the bundled fallback engine, Tunti keeps working offline too.
 
-**Where do my data go?** They stay on your PC (`%APPDATA%\Tunti`). The free AI services only receive the text of your request, like any online chat. No server of ours in between.
+**Where do my data go?** Chats, memory and settings are saved on your PC (`%APPDATA%\Tunti`). To answer, online AI services receive your messages and whatever a job needs: files, photos, parts of the chat and memory, and screenshots when Tunti looks at the screen. Free ones may use them to improve their models, so do not share personal or confidential data. These requests do not go through a server of ours.
 
 **Can I use it on more than one PC?** Base plan is 1 device, Pro is 3.
 
