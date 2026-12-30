@@ -2,7 +2,7 @@
 
 Tunti **no necesita** modelos locales: funciona con las AI gratuitas online y, sin internet, con el motor de reserva incluido en el instalador.
 
-Si quieres un cerebro que corra **en tu PC**, en **Ajustes → Modelos locales** tienes un botón por modelo. Descargas solo lo que quieras, lo borras con un clic y el instalador sigue ligero (1,69 GB).
+Si quieres un cerebro que corra **en tu PC**, en **Ajustes → Modelos locales** tienes un botón por modelo. Descargas solo lo que quieras, lo borras con un clic y el instalador sigue ligero (1,73 GB).
 
 ---
 

@@ -68,7 +68,10 @@ Se Instagram chiede la configurazione del dispositivo o il login, Tunti si ferma
 ## Modelli locali
 
 **Devo scaricarli?**
-No. Servono solo per privacy totale o lavoro offline.
+No. Il motore di base è già nell'installer. Sui PC adatti (almeno 11 GB di RAM, processore abbastanza veloce, spazio sul disco interno) Tunti scarica da solo, in sottofondo, un modello più capace di 2,15 GB; non lo fa a batteria o su reti a consumo. Lo metti in pausa, lo annulli o lo togli in Impostazioni › Modelli locali. Gli altri modelli sono facoltativi.
+
+**E se non voglio mandare niente alle AI online?**
+Accendi **Solo su questo PC** in Impostazioni › Modelli locali: rispondono solo i modelli del tuo PC, e ricerca web, immagini, video ed e-mail online restano spenti. Account, licenza e aggiornamenti continuano a usare la rete, e così i programmi che apri tu. Le risposte sono meno precise di quelle online.
 
 **Quanta RAM serve?**
 Da ~4 GB (solo testo) a ~6,5 GB (Q4 + projector). Con poca RAM usa IQ3 + projector Q8 oppure gemma3:4b.

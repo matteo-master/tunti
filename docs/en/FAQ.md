@@ -68,7 +68,10 @@ If Instagram asks for device setup or login, Tunti stops (it does not insist). C
 ## Local models
 
 **Do I have to download them?**
-No. They are only for full privacy or offline work.
+No. The basic engine is already in the installer. On suitable PCs (at least 11 GB of RAM, a fast enough processor, room on the internal disk) Tunti downloads a more capable 2.15 GB model by itself in the background; it does not do so on battery or on metered networks. You pause it, cancel it or remove it in Settings › Local models. The other models are optional.
+
+**What if I do not want to send anything to the online AIs?**
+Switch on **Only on this PC** in Settings › Local models: only the models on your PC answer, and web search, images, videos and online e-mail stay off. Account, licence and updates still use the network, and so do the programs you open yourself. The answers are less accurate than those of the online AIs.
 
 **How much RAM do I need?**
 From ~4 GB (text only) to ~6.5 GB (Q4 + projector). With little RAM use IQ3 + Q8 projector or gemma3:4b.
