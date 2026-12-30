@@ -19,7 +19,7 @@
   <a href="https://tunti.eu"><img alt="Website" src="https://img.shields.io/badge/website-tunti.eu-82f53b?style=for-the-badge&labelColor=0d1226"></a>
   <a href="https://huggingface.co/datasets/masterbudz01/tunti"><img alt="Download" src="https://img.shields.io/badge/download-Hugging%20Face-5eead4?style=for-the-badge&labelColor=0d1226"></a>
   <a href="https://github.com/matteo-master/tunti"><img alt="Repository" src="https://img.shields.io/badge/repo-matteo--master%2Ftunti-5eead4?style=for-the-badge&labelColor=0d1226"></a>
-  <img alt="Version" src="https://img.shields.io/badge/version-2.0-a78bfa?style=for-the-badge&labelColor=0d1226">
+  <img alt="Version" src="https://img.shields.io/badge/version-2.0.1-a78bfa?style=for-the-badge&labelColor=0d1226">
   <img alt="Platforms" src="https://img.shields.io/badge/Windows%2010%2F11%20%C2%B7%20Raspberry%20Pi%205-fb7185?style=for-the-badge&labelColor=0d1226">
 </p>
 
@@ -47,18 +47,18 @@ There is also a **phone app** (a PWA served by the PC or the Brain) and a **USB 
 
 | What | File | Notes |
 |---|---|---|
-| **Tunti for PC** | [`Tunti-Setup-2.0.0.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-2.0.0.exe) | Windows 10/11 64-bit · **1.73 GB** (includes the offline engine) |
-| **Tunti Brain** | [`Tunti-Raspberry-2.0.0.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-2.0.0.tar.gz) | Raspberry Pi 5 · Raspberry Pi OS 64-bit |
+| **Tunti for PC** | [`Tunti-Setup-2.0.1.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-2.0.1.exe) | Windows 10/11 64-bit · **1.73 GB** (includes the offline engine) |
+| **Tunti Brain** | [`Tunti-Raspberry-2.0.1.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-2.0.1.tar.gz) | Raspberry Pi 5 · Raspberry Pi OS 64-bit |
 | Updates | [`update.json`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/update.json) | Signed feed: Tunti updates itself |
 
-Checksums for version **2.0.0**:
+Checksums for version **2.0.1**:
 
 ```
-Tunti-Setup-2.0.0.exe        SHA-256  66904F32F408642978326083E6C383B58D927A9C6D26C7D6C402F56E19EDD27C
-Tunti-Raspberry-2.0.0.tar.gz SHA-256  97F7BFE34A329F87C8AB1F2040FD50FDAFEE4B1480C16933C2E5D153CF9CAF64
+Tunti-Setup-2.0.1.exe        SHA-256  CD26047FECA24678067312083B9757DD8182457FDAAC5CEC689993B1E8F78808
+Tunti-Raspberry-2.0.1.tar.gz SHA-256  570DF44E9448B239DACC9C5D3FF09B316BBDBC327811058BB517BF3420954995
 ```
 
-On Windows, to verify: `Get-FileHash .\Tunti-Setup-2.0.0.exe -Algorithm SHA256`
+On Windows, to verify: `Get-FileHash .\Tunti-Setup-2.0.1.exe -Algorithm SHA256`
 
 > Builds are hosted on **Hugging Face** (links above) and on the website. This repository contains **no binaries**: only documentation and images.
 
@@ -66,7 +66,7 @@ On Windows, to verify: `Get-FileHash .\Tunti-Setup-2.0.0.exe -Algorithm SHA256`
 
 ## Install in three steps
 
-1. **Download** `Tunti-Setup-2.0.0.exe` and run it. Windows shows the SmartScreen warning (the app has no paid code-signing certificate): *More info → Run anyway*.
+1. **Download** `Tunti-Setup-2.0.1.exe` and run it. Windows shows the SmartScreen warning (the app has no paid code-signing certificate): *More info → Run anyway*.
 2. **Install** and open Tunti. On first launch it asks for a licence: you get an automatic **7-day trial**, or you activate a code.
 3. **Sign in** with your account (email or Google) from the website: Tunti picks up the licence for your plan automatically.
 
@@ -163,7 +163,7 @@ More answers: **[docs/FAQ.md](docs/en/FAQ.md)**
 
 ## Project status
 
-- **Version**: 2.0 (30 December 2026), official for Windows; the other systems are in Beta.
+- **Version**: 2.0.1 (31 December 2026), official for Windows; the other systems are in Beta.
 - **Updates**: automatic and signed (Hugging Face → website → download server).
 - **Bugs and ideas**: open an [issue](https://github.com/matteo-master/tunti/issues) with your version and what happened. Logs are in `%APPDATA%\Tunti\logs` (keys are masked automatically).
 
@@ -173,6 +173,10 @@ More answers: **[docs/FAQ.md](docs/en/FAQ.md)**
   <b>VOLTALUNA</b> · Built in Barcelona · <a href="https://tunti.eu">tunti.eu</a><br>
   <sub>This repository contains documentation, images and download links only: no project source code, no installers.</sub>
 </p>
+
+## New in 2.0.1
+
+If a request needs a program that is missing, such as a C++ compiler, Tunti says so and asks before installing it, instead of searching the whole disk. Commands that install a program ask for your yes first, and Stop also closes the programs that were started. Packages added with pip or npm are not covered by this question yet.
 
 ## New in 2.0
 

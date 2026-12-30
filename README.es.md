@@ -46,18 +46,18 @@ También hay **app para el teléfono** (una PWA servida por el PC o el Brain) y 
 
 | Qué | Archivo | Notas |
 |---|---|---|
-| **Tunti para PC** | [`Tunti-Setup-2.0.0.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-2.0.0.exe) | Windows 10/11 64 bits · **1,73 GB** (incluye el motor offline) |
-| **Tunti Brain** | [`Tunti-Raspberry-2.0.0.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-2.0.0.tar.gz) | Raspberry Pi 5 · Raspberry Pi OS 64 bits |
+| **Tunti para PC** | [`Tunti-Setup-2.0.1.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-2.0.1.exe) | Windows 10/11 64 bits · **1,73 GB** (incluye el motor offline) |
+| **Tunti Brain** | [`Tunti-Raspberry-2.0.1.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-2.0.1.tar.gz) | Raspberry Pi 5 · Raspberry Pi OS 64 bits |
 | Actualizaciones | [`update.json`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/update.json) | Feed firmado: Tunti se actualiza solo |
 
-Huellas de la versión **2.0.0**:
+Huellas de la versión **2.0.1**:
 
 ```
-Tunti-Setup-2.0.0.exe        SHA-256  66904F32F408642978326083E6C383B58D927A9C6D26C7D6C402F56E19EDD27C
-Tunti-Raspberry-2.0.0.tar.gz SHA-256  97F7BFE34A329F87C8AB1F2040FD50FDAFEE4B1480C16933C2E5D153CF9CAF64
+Tunti-Setup-2.0.1.exe        SHA-256  CD26047FECA24678067312083B9757DD8182457FDAAC5CEC689993B1E8F78808
+Tunti-Raspberry-2.0.1.tar.gz SHA-256  570DF44E9448B239DACC9C5D3FF09B316BBDBC327811058BB517BF3420954995
 ```
 
-En Windows, para verificar: `Get-FileHash .\Tunti-Setup-2.0.0.exe -Algorithm SHA256`
+En Windows, para verificar: `Get-FileHash .\Tunti-Setup-2.0.1.exe -Algorithm SHA256`
 
 > Los archivos están en **Hugging Face** (enlaces arriba) y en la web. En este repositorio **no hay binarios**: solo documentación e imágenes.
 
@@ -65,7 +65,7 @@ En Windows, para verificar: `Get-FileHash .\Tunti-Setup-2.0.0.exe -Algorithm SHA
 
 ## Instalación en tres pasos
 
-1. **Descarga** `Tunti-Setup-2.0.0.exe` y ábrelo. Windows muestra el aviso SmartScreen (la app no tiene certificado de firma de pago): *Más información → Ejecutar de todas formas*.
+1. **Descarga** `Tunti-Setup-2.0.1.exe` y ábrelo. Windows muestra el aviso SmartScreen (la app no tiene certificado de firma de pago): *Más información → Ejecutar de todas formas*.
 2. **Instala** y abre Tunti. Al primer arranque pide la licencia: tienes **7 días de prueba** automáticos, o activas un código.
 3. **Entra** con tu cuenta (email o Google) desde la web: Tunti obtiene sola la licencia de tu plan.
 
@@ -180,7 +180,7 @@ Más respuestas: **[docs/es/FAQ.md](docs/es/FAQ.md)**
 
 ## Estado del proyecto
 
-- **Versión**: 2.0 (30 de diciembre de 2026), oficial para Windows; los demás sistemas están en Beta.
+- **Versión**: 2.0.1 (31 de diciembre de 2026), oficial para Windows; los demás sistemas están en Beta.
 - **Actualizaciones**: automáticas y firmadas (Hugging Face → web → servidor de descarga).
 - **Bugs y propuestas**: abre una [issue](https://github.com/matteo-master/tunti/issues) con la versión y lo que ha pasado. Los logs están en `%APPDATA%\Tunti\logs` (las claves ya están ocultas).
 
@@ -190,6 +190,10 @@ Más respuestas: **[docs/es/FAQ.md](docs/es/FAQ.md)**
   <b>VOLTALUNA</b> · Desarrollado en Barcelona · <a href="https://tunti.eu">tunti.eu</a><br>
   <sub>Este repositorio contiene solo documentación, imágenes y enlaces: ningún código del proyecto, ningún instalador.</sub>
 </p>
+
+## Novedades de la 2.0.1
+
+Si una petición necesita un programa que falta, como un compilador de C++, Tunti lo dice y pregunta antes de instalarlo, en lugar de buscar por todo el disco. Los comandos que instalan un programa piden antes tu sí, y Detener cierra también los programas iniciados. Los paquetes añadidos con pip o npm todavía no pasan por esta pregunta.
 
 ## Novedades 2.0
 
