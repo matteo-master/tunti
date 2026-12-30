@@ -2,7 +2,7 @@
 
 Tunti does **not need** local models: it works with free online AI and, without internet, with the fallback engine bundled in the installer.
 
-If you want a brain that runs **on your own PC**, **Settings → Local models** gives you a button per model. Download only what you want, remove it with one click, and the installer stays light (1.69 GB).
+If you want a brain that runs **on your own PC**, **Settings → Local models** gives you a button per model. Download only what you want, remove it with one click, and the installer stays light (1.73 GB).
 
 ---
 

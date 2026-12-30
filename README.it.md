@@ -18,7 +18,7 @@
 <p align="center">
   <a href="https://tunti.eu"><img alt="Sito" src="https://img.shields.io/badge/sito-tunti.eu-82f53b?style=for-the-badge&labelColor=0d1226"></a>
   <a href="https://huggingface.co/datasets/masterbudz01/tunti"><img alt="Download" src="https://img.shields.io/badge/download-Hugging%20Face-5eead4?style=for-the-badge&labelColor=0d1226"></a>
-  <img alt="Versione" src="https://img.shields.io/badge/versione-1.9.61%20Beta-a78bfa?style=for-the-badge&labelColor=0d1226">
+  <img alt="Versione" src="https://img.shields.io/badge/versione-2.0-a78bfa?style=for-the-badge&labelColor=0d1226">
   <img alt="Piattaforme" src="https://img.shields.io/badge/Windows%2010%2F11%20%C2%B7%20Raspberry%20Pi%205-fb7185?style=for-the-badge&labelColor=0d1226">
 </p>
 
@@ -46,18 +46,18 @@ C'è anche l'**app del telefono** (una PWA servita dal PC o dal Brain) e una **c
 
 | Cosa | File | Note |
 |---|---|---|
-| **Tunti per PC** | [`Tunti-Setup-1.9.61.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-1.9.61.exe) | Windows 10/11 a 64 bit · **1,70 GB** (include il motore offline) |
-| **Tunti Brain** | [`Tunti-Raspberry-1.9.61.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-1.9.61.tar.gz) | Raspberry Pi 5 · Raspberry Pi OS 64 bit |
+| **Tunti per PC** | [`Tunti-Setup-2.0.0.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-2.0.0.exe) | Windows 10/11 a 64 bit · **1,73 GB** (include il motore offline) |
+| **Tunti Brain** | [`Tunti-Raspberry-2.0.0.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-2.0.0.tar.gz) | Raspberry Pi 5 · Raspberry Pi OS 64 bit |
 | Aggiornamenti | [`update.json`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/update.json) | Feed firmato: Tunti si aggiorna da solo |
 
-Impronte della versione **1.9.61**:
+Impronte della versione **2.0.0**:
 
 ```
-Tunti-Setup-1.9.61.exe        SHA-256  760B491486C979E473C7821BCBE8A57D9EF14892B9D4395AF6F3E8C1951552DA
-Tunti-Raspberry-1.9.61.tar.gz SHA-256  717163E3A678B867F801F78809AFAB0C23C34662FEA63B74981142A9BA730EC2
+Tunti-Setup-2.0.0.exe        SHA-256  66904F32F408642978326083E6C383B58D927A9C6D26C7D6C402F56E19EDD27C
+Tunti-Raspberry-2.0.0.tar.gz SHA-256  97F7BFE34A329F87C8AB1F2040FD50FDAFEE4B1480C16933C2E5D153CF9CAF64
 ```
 
-Su Windows, per verificare: `Get-FileHash .\Tunti-Setup-1.9.61.exe -Algorithm SHA256`
+Su Windows, per verificare: `Get-FileHash .\Tunti-Setup-2.0.0.exe -Algorithm SHA256`
 
 > I file stanno su **Hugging Face** (link sopra) e sul sito. In questa repository **non ci sono binari**: solo documentazione e immagini.
 
@@ -65,7 +65,7 @@ Su Windows, per verificare: `Get-FileHash .\Tunti-Setup-1.9.61.exe -Algorithm SH
 
 ## Installazione in tre passi
 
-1. **Scarica** `Tunti-Setup-1.9.61.exe` e aprilo. Windows mostra l'avviso SmartScreen (l'app non ha un certificato a pagamento): *Ulteriori informazioni → Esegui comunque*.
+1. **Scarica** `Tunti-Setup-2.0.0.exe` e aprilo. Windows mostra l'avviso SmartScreen (l'app non ha un certificato a pagamento): *Ulteriori informazioni → Esegui comunque*.
 2. **Installa** e apri Tunti. Al primo avvio chiede la licenza: hai **7 giorni di prova** automatici, oppure attivi un codice.
 3. **Accedi** con il tuo account (email o Google) dal sito: Tunti prende da solo la licenza del tuo piano.
 
@@ -180,7 +180,7 @@ Altre risposte: **[docs/it/FAQ.md](docs/it/FAQ.md)**
 
 ## Stato del progetto
 
-- **Versione**: 1.9.61 Beta (6 dicembre 2026).
+- **Versione**: 2.0 (30 dicembre 2026), ufficiale per Windows; gli altri sistemi sono in Beta.
 - **Aggiornamenti**: automatici e firmati (Hugging Face → sito → download server).
 - **Bug e proposte**: apri una [issue](https://github.com/matteo-master/tunti/issues) con la versione e cosa è successo. I log sono in `%APPDATA%\Tunti\logs` (le chiavi sono mascherate da sole).
 
@@ -190,6 +190,10 @@ Altre risposte: **[docs/it/FAQ.md](docs/it/FAQ.md)**
   <b>VOLTALUNA</b> · Sviluppato a Barcellona · <a href="https://tunti.eu">tunti.eu</a><br>
   <sub>Questa repository contiene solo documentazione, immagini e link: nessun codice del progetto, nessun installer.</sub>
 </p>
+
+## Novità 2.0
+
+Prima versione ufficiale per Windows. Orecchio nuovo per i comandi a voce, che lavora sul PC. Sui PC adatti Tunti scarica da solo, in sottofondo, un modello AI locale più capace (2,15 GB): si può mettere in pausa, annullare o togliere in Impostazioni › Modelli locali. Lì c'è anche «Solo su questo PC», che spegne le AI e i servizi online.
 
 ## Novita 1.9.61
 

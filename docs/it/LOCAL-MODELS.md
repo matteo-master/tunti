@@ -2,7 +2,7 @@
 
 Tunti **non ha bisogno** di modelli locali: funziona con le AI gratuite online e, senza internet, con il motore di riserva incluso nell'installer.
 
-Se vuoi un cervello che gira **sul tuo PC**, in **Impostazioni → Local models** trovi un bottone per ogni modello. Scarichi solo quello che vuoi, lo rimuovi con un clic e l'installer resta leggero (1,69 GB).
+Se vuoi un cervello che gira **sul tuo PC**, in **Impostazioni → Local models** trovi un bottone per ogni modello. Scarichi solo quello che vuoi, lo rimuovi con un clic e l'installer resta leggero (1,73 GB).
 
 ---
 

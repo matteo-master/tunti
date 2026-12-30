@@ -15,7 +15,7 @@ It answers in English, Italian and Spanish, and follows the language you write i
 Windows 10/11 64-bit and Raspberry Pi (Brain). The engine is Node/Electron: other systems are not officially supported.
 
 **Where do my data go?**
-They stay on your PC in `%APPDATA%\Tunti` (chats, memory, settings). Online AI services only receive the text of your request. No server of ours in between.
+Chats, memory and settings are saved on your PC in `%APPDATA%\Tunti`. To answer, online AI services receive your messages and whatever a job needs: files, photos, parts of the chat and memory, and screenshots when Tunti looks at the screen. Free ones may use them to improve their models, so do not share personal or confidential data. These requests do not go through a server of ours.
 
 **Can Tunti delete my files?**
 It only changes files when you ask it to, and it keeps a **daily backup** before modifying anything. Computer control (clicks, keys) is **off** by default, requires permission per chat, and has a `Ctrl+Alt+Esc` kill switch.
@@ -68,7 +68,10 @@ If Instagram asks for device setup or login, Tunti stops (it does not insist). C
 ## Local models
 
 **Do I have to download them?**
-No. They are only for full privacy or offline work.
+No. The basic engine is already in the installer. On suitable PCs (at least 11 GB of RAM, a fast enough processor, room on the internal disk) Tunti downloads a more capable 2.15 GB model by itself in the background; it does not do so on battery or on metered networks. You pause it, cancel it or remove it in Settings › Local models. The other models are optional.
+
+**What if I do not want to send anything to the online AIs?**
+Switch on **Only on this PC** in Settings › Local models: only the models on your PC answer, and web search, images, videos and online e-mail stay off. Account, licence and updates still use the network, and so do the programs you open yourself. The answers are less accurate than those of the online AIs.
 
 **How much RAM do I need?**
 From ~4 GB (text only) to ~6.5 GB (Q4 + projector). With little RAM use IQ3 + Q8 projector or gemma3:4b.

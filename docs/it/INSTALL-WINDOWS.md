@@ -15,12 +15,12 @@
 ## 1. Scarica
 
 - Dal sito: <https://tunti.eu> → **Download**
-- Oppure direttamente: [`Tunti-Setup-1.9.61.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-1.9.61.exe) (1,70 GB)
+- Oppure direttamente: [`Tunti-Setup-2.0.0.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-2.0.0.exe) (1,73 GB)
 
 Controlla l'impronta (facoltativo ma consigliato):
 
 ```powershell
-Get-FileHash .\Tunti-Setup-1.9.61.exe -Algorithm SHA256
+Get-FileHash .\Tunti-Setup-2.0.0.exe -Algorithm SHA256
 # 760B491486C979E473C7821BCBE8A57D9EF14892B9D4395AF6F3E8C1951552DA
 ```
 

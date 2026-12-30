@@ -15,7 +15,7 @@ Responde en español, inglés e italiano, y sigue el idioma en el que escribes. 
 Windows 10/11 64 bits y Raspberry Pi (Brain). El motor es Node/Electron: otros sistemas no están soportados oficialmente.
 
 **¿Adónde van mis datos?**
-Se quedan en tu PC en `%APPDATA%\Tunti` (chats, memoria, ajustes). Las AI online reciben solo el texto de la petición. Ningún servidor nuestro en medio.
+Los chats, la memoria y los ajustes se guardan en tu PC en `%APPDATA%\Tunti`. Para responder, las IA en línea reciben tus mensajes y lo que haga falta para el trabajo: archivos, fotos, partes del chat y de la memoria, y capturas cuando Tunti mira la pantalla. Las gratuitas pueden usarlos para mejorar sus modelos: no compartas datos personales o confidenciales. Estas peticiones no pasan por un servidor nuestro.
 
 **¿Tunti puede borrar mis archivos?**
 Cambia archivos solo cuando se lo pides y guarda una **copia de seguridad** diaria antes de modificar. El control del ordenador (clics, teclas) está **apagado** por defecto, pide permiso por chat y tiene el freno `Ctrl+Alt+Esc`.
@@ -68,7 +68,10 @@ Si Instagram pide la configuración del dispositivo o el login, Tunti se para (n
 ## Modelos locales
 
 **¿Tengo que descargarlos?**
-No. Solo hacen falta para privacidad total o para trabajar sin conexión.
+No. El motor básico ya viene en el instalador. En los PC adecuados (al menos 11 GB de RAM, un procesador bastante rápido, espacio en el disco interno) Tunti descarga solo, en segundo plano, un modelo más capaz de 2,15 GB; no lo hace con batería ni en redes de uso medido. Lo pausas, lo cancelas o lo quitas en Ajustes › Modelos locales. Los demás modelos son opcionales.
+
+**¿Y si no quiero enviar nada a las IA en línea?**
+Activa **Solo en este PC** en Ajustes › Modelos locales: solo responden los modelos de tu PC, y la búsqueda web, las imágenes, los vídeos y el correo en línea quedan apagados. La cuenta, la licencia y las actualizaciones siguen usando la red, igual que los programas que abras tú. Las respuestas son menos precisas que las de las IA en línea.
 
 **¿Cuánta RAM necesito?**
 Desde ~4 GB (solo texto) hasta ~6,5 GB (Q4 + proyector). Con poca RAM usa IQ3 + proyector Q8 o gemma3:4b.

@@ -15,7 +15,7 @@ Risponde in italiano, spagnolo e inglese, e segue la lingua in cui scrivi. L'int
 Windows 10/11 a 64 bit e Raspberry Pi (Brain). Il motore è Node/Electron: altri sistemi non sono supportati ufficialmente.
 
 **I miei dati dove finiscono?**
-Restano sul tuo PC in `%APPDATA%\Tunti` (chat, memoria, impostazioni). Le AI online ricevono solo il testo della richiesta. Nessun server nostro in mezzo.
+Chat, memoria e impostazioni sono salvate sul tuo PC in `%APPDATA%\Tunti`. Per rispondere, le AI online ricevono i tuoi messaggi e quello che serve al lavoro: file, foto, parti della chat e della memoria, e schermate quando Tunti guarda lo schermo. Quelle gratuite possono usarli per migliorare i loro modelli: non condividere dati personali o riservati. Queste richieste non passano da un nostro server.
 
 **Tunti può cancellare i miei file?**
 Cambia i file solo quando glielo chiedi e tiene una **copia di sicurezza** giornaliera prima di modificare. Il controllo del computer (clic, tasti) è **spento** di default, richiede permesso per ogni chat e ha il freno `Ctrl+Alt+Esc`.
@@ -68,7 +68,10 @@ Se Instagram chiede la configurazione del dispositivo o il login, Tunti si ferma
 ## Modelli locali
 
 **Devo scaricarli?**
-No. Servono solo per privacy totale o lavoro offline.
+No. Il motore di base è già nell'installer. Sui PC adatti (almeno 11 GB di RAM, processore abbastanza veloce, spazio sul disco interno) Tunti scarica da solo, in sottofondo, un modello più capace di 2,15 GB; non lo fa a batteria o su reti a consumo. Lo metti in pausa, lo annulli o lo togli in Impostazioni › Modelli locali. Gli altri modelli sono facoltativi.
+
+**E se non voglio mandare niente alle AI online?**
+Accendi **Solo su questo PC** in Impostazioni › Modelli locali: rispondono solo i modelli del tuo PC, e ricerca web, immagini, video ed e-mail online restano spenti. Account, licenza e aggiornamenti continuano a usare la rete, e così i programmi che apri tu. Le risposte sono meno precise di quelle online.
 
 **Quanta RAM serve?**
 Da ~4 GB (solo testo) a ~6,5 GB (Q4 + projector). Con poca RAM usa IQ3 + projector Q8 oppure gemma3:4b.
