@@ -1,7 +1,7 @@
 #!/bin/bash
 # a Mac as it comes out of the box: no command line tools, no Homebrew (only on a throw-away machine of GitHub)
 [ "$GITHUB_ACTIONS" = true ] || exit 1
-H="$(cd "$(dirname "$0")" && pwd)"; N="$(mktemp -d)/node"; cp "$(command -v node)" "$N"; W="$(mktemp -d)"; cp "$H"/*.mjs "$H/emote.svg" "$W"; cd "$W"; npm i --silent @resvg/resvg-wasm@2.6.2
+H="$(cd "$(dirname "$0")" && pwd)"; N="$(mktemp -d)"; curl -fsSL "https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-$(uname -m | sed s/x86_64/x64/).tar.gz" | tar xz -C "$N" --strip-components 1; N="$N/bin/node"; W="$(mktemp -d)"; cp "$H"/*.mjs "$H/emote.svg" "$W"; cd "$W"; npm i --silent @resvg/resvg-wasm@2.6.2
 cat >t.mjs <<'J'
 import { appleToolsMissing, appleShim, openAppleWindow } from "./apple-tools.mjs"; import { spawnSync } from "node:child_process"; import fs from "node:fs";
 console.log("missing:", appleToolsMissing(), "| python3 ->", appleShim("which python3 && python3 --version") || "works", "| pip3 ->", appleShim("pip3 install svgwrite") || "works", "| git ->", appleShim("git status") || "works");
