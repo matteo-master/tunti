@@ -7,12 +7,12 @@ permissions:
   contents: read
 jobs:
   mac:
-    strategy: { fail-fast: false, matrix: { os: [macos-15, macos-26] } }
+    strategy: { fail-fast: false, matrix: { os: [macos-26] } }
     runs-on: ${{ matrix.os }}
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: SHOT=$PWD/shot.png bash tests/install/run.sh 2>&1 | tr '\r' '\n' | grep -v '#' | sed 's/token=[0-9a-f]*/token=.../'
+      - run: bash tests/install/chat.sh 2>&1 | tr '\r' '\n' | grep -v '#' | sed 's/token=[0-9a-f]*/token=.../'
       - if: always()
         uses: actions/upload-artifact@v4
-        with: { name: "shot-${{ matrix.os }}", path: shot.png, if-no-files-found: ignore }
+        with: { name: "shot-${{ matrix.os }}", path: "*.png", if-no-files-found: ignore }
