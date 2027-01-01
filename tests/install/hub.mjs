@@ -1,6 +1,8 @@
 import fs from "node:fs";
 const TK = JSON.parse(fs.readFileSync(process.argv[2])).webServer.token, sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const q = (on, action, p) => fetch("http://127.0.0.1:20566/api/hub", { method: "POST", headers: { cookie: "tunti_web=" + TK, "content-type": "application/json" }, body: JSON.stringify({ on, action, p }) }).then((r) => r.json());
+const once = (on, action, p) => fetch("http://127.0.0.1:20566/api/hub", { method: "POST", headers: { cookie: "tunti_web=" + TK, "content-type": "application/json", connection: "close" }, body: JSON.stringify({ on, action, p }) }).then((r) => r.json());
+// (an answer that does not come is told, then asked again: if Tunti is really gone, the second time fails too)
+const q = async (...a) => { for (let n = 0; ; n++) try { return await once(...a); } catch (e) { console.log("no answer:", a.slice(0, 2).join(" "), String(e.cause?.code || e.message)); if (n >= 5 || a[1] === "start") throw e; await sleep(3000); } };
 let bad = 0; const ok = (n, v, more = "") => { console.log((v ? "PASS " : "FAIL ") + n, more); if (!v) bad = 1; }, t0 = Date.now(), secs = () => Math.round((Date.now() - t0) / 1000) + " s";
 await q("engine"); let s; do { await sleep(1000); s = await q("state"); } while (s.engine.job);
 ok("engine", s.engine.ready, secs() + " " + s.engine.error); if (!s.engine.ready) process.exit(1);
