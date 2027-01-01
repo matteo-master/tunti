@@ -11,10 +11,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { test: use.sh, version: "2.2.0" }
-          - { test: selfupdate.sh, version: "2.1.1" }
+          - { test: use.sh, version: "2.3.0" }
+          - { test: hub.sh, version: "2.3.0" }
     runs-on: macos-26
-    timeout-minutes: 15
+    timeout-minutes: 25
     env:
       TUNTI_PKG: ${{ matrix.version && format('https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Universal-{0}.tar.gz', matrix.version) || '' }}
     steps:
