@@ -1,0 +1,44 @@
+name: iphone
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths: ["iphone/**", ".github/workflows/iphone.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  TUNTI_URL: https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Universal-2.0.2.tar.gz
+  TUNTI_SHA: cb90bd77e199f02b802093676682479b6d1c1f97e3157c1474d0270ba23cf392
+  TUNTI_VERSION: 2.0.2
+jobs:
+  app:
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: [telefono, prova]
+    runs-on: macos-26
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: iphone
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install xcodegen
+      - run: strumenti/prepara.sh "$TUNTI_URL" "$TUNTI_SHA" && xcodegen
+      - if: matrix.kind == 'telefono'
+        run: |
+          xcodebuild -project Tunti.xcodeproj -scheme Tunti -configuration Release -sdk iphoneos -derivedDataPath build/d MARKETING_VERSION=$TUNTI_VERSION CURRENT_PROJECT_VERSION=${{ github.run_number }} CODE_SIGNING_ALLOWED=NO -quiet build
+          mkdir -p build/Payload && cp -R build/d/Build/Products/Release-iphoneos/Tunti.app build/Payload/
+          cd build && zip -qry Tunti.ipa Payload && ls -l Tunti.ipa && shasum -a 256 Tunti.ipa
+      - if: matrix.kind == 'prova'
+        run: |
+          xcodebuild -project Tunti.xcodeproj -scheme Tunti -configuration Release -sdk iphonesimulator -arch arm64 -derivedDataPath build/d MARKETING_VERSION=$TUNTI_VERSION CODE_SIGNING_ALLOWED=NO -quiet build
+          strumenti/prova.sh build/d/Build/Products/Release-iphonesimulator/Tunti.app
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.kind }}
+          path: |
+            iphone/build/Tunti.ipa
+            iphone/build/prova
+          if-no-files-found: ignore

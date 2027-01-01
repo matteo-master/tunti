@@ -1,0 +1,31 @@
+name: Tunti
+options: { bundleIdPrefix: eu.tunti, deploymentTarget: { iOS: "15.0" }, createIntermediateGroups: true }
+targets:
+  Tunti:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Assets.xcassets
+      - { path: build/motore, type: folder, buildPhase: resources }
+    dependencies: [{ framework: build/NodeMobile.xcframework, embed: true, codeSign: false }]
+    info:
+      path: build/Info.plist
+      properties:
+        CFBundleDisplayName: Tunti
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleLocalizations: [en, it, es]
+        UILaunchScreen: { UIColorName: Sfondo }
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        NSAppTransportSecurity: { NSAllowsLocalNetworking: true }
+        NSMicrophoneUsageDescription: "Tunti / Microphone: dettare e parlare con Tunti, to dictate and talk with Tunti."
+        NSCameraUsageDescription: "Tunti / Camera: mandare foto a Tunti, to send photos to Tunti."
+        NSPhotoLibraryUsageDescription: "Tunti / Photos: scegliere foto per Tunti, to choose photos for Tunti."
+        NSPhotoLibraryAddUsageDescription: "Tunti / Photos: salvare le immagini create, to save the pictures it makes."
+        NSLocalNetworkUsageDescription: "Tunti / Local network: collegarsi agli altri tuoi Tunti, to reach your other Tunti devices."
+    settings:
+      base: { PRODUCT_BUNDLE_IDENTIFIER: eu.tunti.app, SWIFT_VERSION: "5.0", TARGETED_DEVICE_FAMILY: "1,2", ENABLE_BITCODE: NO, ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon, MARKETING_VERSION: "0.0.0", CURRENT_PROJECT_VERSION: "1", CODE_SIGNING_ALLOWED: NO, SWIFT_OBJC_BRIDGING_HEADER: Sources/Bridging.h }
