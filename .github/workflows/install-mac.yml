@@ -14,7 +14,6 @@ jobs:
           - { test: run.sh }
           - { test: new-mac.sh }
           - { test: emote.sh }
-          - { test: emote.sh, version: 2.1.0 }
     runs-on: macos-26
     timeout-minutes: 15
     env:

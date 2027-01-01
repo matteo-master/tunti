@@ -10,6 +10,7 @@ xcode-select -p; export TUNTI_SITE=http://127.0.0.1:9100 TUNTI_LANG=it TUNTI_ROO
 script -q /dev/null sh -c "curl -fsSL $TUNTI_SITE/install | sh" </dev/null; ~/.local/bin/tunti stato | head -3
 "$N" "$H/ask.mjs" "vorrei un emote in stile minimal, artistico, con colori tenui tendenti al pastello con le dimensioni standard di twitch, vorrei un simbolo che trasmette good vibes, riprendendo lo stile di una cima di erba"
 screencapture -x "$OUT/chat-1.png"; "$N" "$H/ask.mjs" "con python calcola quanti giorni mancano al 25 dicembre 2027"
-sleep 5; screencapture -x "$OUT/chat-2.png"; ps ax | grep "Install Command Line" | grep -v grep && echo "APPLE WINDOW OPEN"
+pkill -x Preview; osascript -e 'tell application "Safari" to activate' & sleep 12; screencapture -x "$OUT/chat-2.png"
+sudo safaridriver --enable; safaridriver -p 4599 & sleep 2; "$N" "$H/page.mjs" "$OUT/chat-3.png"; ps ax | grep "Install Command Line" | grep -v grep && echo "APPLE WINDOW OPEN"
 find ~/Tunti ~/Desktop \( -name "*.png" -o -name "*.svg" \) | while read -r f; do ls -l "$f"; cp "$f" "$OUT/emote--$(basename "$f")"; done
-kill $P1 $P2
+kill $P1 $P2; pkill safaridriver
