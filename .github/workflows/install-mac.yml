@@ -11,16 +11,16 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { test: run.sh }
-          - { test: new-mac.sh }
-          - { test: emote.sh }
+          - { test: use.sh, version: "2.2.0" }
+          - { test: run.sh, version: "2.2.0" }
     runs-on: macos-26
     timeout-minutes: 15
     env:
       TUNTI_PKG: ${{ matrix.version && format('https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Universal-{0}.tar.gz', matrix.version) || '' }}
     steps:
       - uses: actions/checkout@v4
-      - run: SHOT=$PWD/shot.png bash tests/install/${{ matrix.test }} 2>&1 | tr '\r' '\n' | grep -v '##' | sed 's/token=[0-9a-f]*/token=.../'
+      - shell: bash
+        run: SHOT=$PWD/shot.png bash tests/install/${{ matrix.test }} 2>&1 | tr '\r' '\n' | grep -v '##' | sed 's/token=[0-9a-f]*/token=.../'
       - if: always()
         uses: actions/upload-artifact@v4
         with: { name: "shot-${{ matrix.test }}-${{ matrix.version || 'live' }}", path: "*.png\n*.svg", if-no-files-found: ignore }
