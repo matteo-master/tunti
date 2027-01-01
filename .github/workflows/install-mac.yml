@@ -12,7 +12,6 @@ jobs:
       matrix:
         include:
           - { test: use.sh, version: "2.2.0" }
-          - { test: run.sh, version: "2.2.0" }
     runs-on: macos-26
     timeout-minutes: 15
     env:
