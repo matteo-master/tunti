@@ -1,7 +1,7 @@
 // test site: the installer of this folder + the published package with the test account server inside
 import http from "node:http"; import fs from "node:fs"; import crypto from "node:crypto"; import { execSync } from "node:child_process";
 const H = new URL(".", import.meta.url).pathname, W = process.argv[2], sh = (c) => execSync(c, { stdio: ["ignore", "pipe", "inherit"] }).toString();
-const q = process.argv[3]; const plan = sh(`curl -fsSL "https://tunti.eu/install?plan=1&${q}"`); const url = /^url=(.*)$/m.exec(plan)[1];
+const q = process.argv[3]; const plan = sh(`curl -fsSL "https://tunti.eu/install?plan=1&${q}"`); const url = process.env.TUNTI_PACKAGE || "https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Universal-2.1.0.tar.gz";
 sh(`mkdir -p ${W}/x && curl -fsSL -o ${W}/p.tgz "${url}" && tar xzf ${W}/p.tgz -C ${W}/x && cp ${W}/account-config.json ${W}/x/tunti/core/src/ && tar czf ${W}/t.tgz -C ${W}/x tunti`);
 const sum = crypto.createHash("sha256").update(fs.readFileSync(W + "/t.tgz")).digest("hex");
 const mine = plan.replace(/^url=.*$/m, "url=http://127.0.0.1:9100/t.tgz").replace(/^sha256=.*$/m, "sha256=" + sum).replace(/^brain_.*\n/gm, "");
