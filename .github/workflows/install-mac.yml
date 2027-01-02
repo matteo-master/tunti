@@ -11,7 +11,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { test: account.sh, version: "2.3.1" }
+          - { test: selfupdate.sh, version: "2.3.0" }
     runs-on: macos-26
     timeout-minutes: 25
     env:
