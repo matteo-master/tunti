@@ -37,7 +37,7 @@
 
   <text x="188" y="148" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="76" font-weight="700" fill="#e8eefc" letter-spacing="-2">Tunti</text>
   <text x="188" y="196" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="27" fill="#9aa8cf">The AI assistant that works on your PC</text>
-  <text x="188" y="238" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="20" fill="#6f7da8">Windows 10/11 · Raspberry Pi 5 · free AI only, no API keys</text>
+  <text x="188" y="238" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="20" fill="#6f7da8">Windows · Mac · Linux · Raspberry Pi · free AI only, no API keys</text>
 
   <g font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="16" fill="#c9d4f2">
     <rect x="188" y="262" width="160" height="34" rx="17" fill="#131b36" stroke="#243058"/>

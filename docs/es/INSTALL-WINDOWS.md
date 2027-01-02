@@ -6,7 +6,7 @@
 |---|---|---|
 | Sistema | Windows 10 64 bits | Windows 11 64 bits |
 | Memoria | 8 GB | 16 GB |
-| Disco | 2,5 GB libres | 5 GB (los modelos locales son opcionales) |
+| Disco | 8 GB libres | más, si quieres otros modelos locales |
 | Red | necesaria para las AI online | — |
 | Tarjeta gráfica | cualquiera | una GPU ayuda con los modelos locales |
 
@@ -14,14 +14,12 @@
 
 ## 1. Descarga
 
-- Desde la web: <https://tunti.eu> → **Descargar**
-- O directamente: [`Tunti-Setup-2.0.1.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-2.0.1.exe) (1,73 GB)
+- Desde la web: **[tunti.eu/installa](https://tunti.eu/installa)** → **Windows** (unos 1,7 GB, siempre la última versión)
 
-Comprueba la huella (opcional pero recomendable):
+Comprueba la huella: debe ser igual al SHA-256 escrito junto a la descarga en la web. Si es distinta, borra el archivo.
 
 ```powershell
-Get-FileHash .\Tunti-Setup-2.0.1.exe -Algorithm SHA256
-# 760B491486C979E473C7821BCBE8A57D9EF14892B9D4395AF6F3E8C1951552DA
+Get-FileHash "$HOME\Downloads\Tunti-Setup-*.exe" -Algorithm SHA256
 ```
 
 ## 2. Instala
@@ -52,7 +50,7 @@ Sin licencia la app no arranca: es una decisión contra las copias pirata.
 
 ## Actualizaciones
 
-Tunti se actualiza **solo**: comprueba la versión firmada en Hugging Face, te pregunta si instalarla, la descarga, verifica sha512 y la firma, y se reinicia. No tienes que hacer nada.
+Tunti se actualiza **solo**: comprueba la versión firmada en Hugging Face, la descarga, verifica sha512 y la firma, la instala cuando no estás usando el PC y se vuelve a abrir. No tienes que hacer nada.
 
 Para comprobarlo a mano: *Ajustes → Actualizaciones*.
 
@@ -71,7 +69,7 @@ Para comprobarlo a mano: *Ajustes → Actualizaciones*.
 | Las respuestas son lentas | Las AI gratuitas tienen colas y pausas (Pollinations ~30 s). Tunti pasa solo al servicio siguiente. |
 | Un turno parece bloqueado | Pulsa **Stop**: desde la 1.9.19 se detiene al instante. Si no basta, reinicia Tunti: el historial se conserva. |
 | El control del ordenador no hace clic | Comprueba el interruptor en Ajustes y que diste permiso al chat. |
-| Disco lleno / la instalación falla | Hacen falta ~2,5 GB libres: el instalador incluye un motor offline de 1,1 GB. |
+| Disco lleno / la instalación falla | Hacen falta unos 8 GB libres: el instalador incluye el motor offline. |
 | Necesitas los logs para un informe | `%APPDATA%\Tunti\logs\tunti-AAAA-MM-DD.log` (las claves están ocultas). |
 
 ---

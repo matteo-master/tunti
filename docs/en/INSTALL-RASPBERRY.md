@@ -14,38 +14,24 @@
 
 ---
 
-## 1. Download the package
+## 1. Install with one command
 
-- From the website: <https://tunti.eu> → **Download**
-- Direct: [`Tunti-Raspberry-2.0.1.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-2.0.1.tar.gz)
-
-Hash: `717163E3A678B867F801F78809AFAB0C23C34662FEA63B74981142A9BA730EC2`
-
-## 2. Copy and unpack
-
-From your computer to the Pi (replace `tunti.local` with your address):
+On the Raspberry (or connected to it with `ssh`), open the terminal and paste:
 
 ```bash
-scp Tunti-Raspberry-2.0.1.tar.gz tunti@tunti.local:/tmp/
-ssh tunti@tunti.local
-tar -xzf /tmp/Tunti-Raspberry-2.0.1.tar.gz -C ~
+curl -fsSL https://tunti.eu/install | sh
 ```
 
-## 3. Install
+It always downloads the latest version and checks its fingerprint. On a Raspberry Pi 4 or 5 with at least 4 GB it asks whether to install the complete **Tunti Brain**, with voice, microphone, speaker and camera (about 2 GB): answer **y**. The Raspberry password is asked once. All the details are on [tunti.eu/installa](https://tunti.eu/installa).
 
-```bash
-cd ~/tunti-raspberry
-./install.sh
-```
-
-The script:
+Tunti Brain then:
 
 - installs Node 22 into `~/node` (no `sudo` for the app);
 - creates `~/tunti-core` with the engine and **user** systemd services: `tunti-core`, `tunti-device`, `tunti-power-log`;
 - prepares `~/Tunti` (shared files) and `~/.tunti` (data, chats, memory);
 - leaves Tunti listening on port **20300**.
 
-## 4. Guided setup (portal)
+## 2. Guided setup (portal)
 
 On first boot the Brain opens a **setup portal** (`Tunti-Setup-XXXX` hotspot when there is no network, then a page at `http://<brain-ip>/`):
 
@@ -53,7 +39,7 @@ On first boot the Brain opens a **setup portal** (`Tunti-Setup-XXXX` hotspot whe
 2. **Bluetooth speaker** (optional: the voice comes out there)
 3. **Licence** — required on the Brain too: paste the code or sign in with your account
 
-## 5. Voice and camera
+## 3. Voice and camera
 
 - The voice uses **Kokoro** (offline, Italian voice), Edge neural voices as a first alternative, Piper as a fallback.
 - To wake it up, say **"Tunti"** (a fast Whisper ear listens for the word, then the accurate transcription starts).
@@ -79,10 +65,7 @@ Every phone command requires that **you ask for it**: Tunti never sends messages
 
 ## Updates
 
-Two ways:
-
-1. from the PC chat with the Brain: *"update yourself"*;
-2. manually: download the new tarball, unpack it and restart the engine (see above).
+Tunti Brain updates **by itself**, only with packages signed by VOLTALUNA. To do it right away, run the installation command again: memory, chats and settings stay.
 
 ## Troubleshooting
 
@@ -96,4 +79,4 @@ Two ways:
 
 ---
 
-Back to the **[README](../../README.en.md)** · More guides in **[docs/en](.)**
+Back to the **[README](../../README.md)** · More guides in **[docs/en](.)**

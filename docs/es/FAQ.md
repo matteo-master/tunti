@@ -12,10 +12,10 @@ No. Tunti funciona con servicios gratuitos **sin clave**. Si quieres, puedes con
 Responde en español, inglés e italiano, y sigue el idioma en el que escribes. La interfaz es ES/EN/IT.
 
 **¿En qué sistemas funciona?**
-Windows 10/11 64 bits y Raspberry Pi (Brain). El motor es Node/Electron: otros sistemas no están soportados oficialmente.
+La versión oficial es la de Windows 10/11 de 64 bits. Mac, Linux, Raspberry Pi, Android y iPhone están en Beta. Lo que funciona en cada dispositivo está en [tunti.eu/installa](https://tunti.eu/installa).
 
 **¿Adónde van mis datos?**
-Los chats, la memoria y los ajustes se guardan en tu PC en `%APPDATA%\Tunti`. Para responder, las IA en línea reciben tus mensajes y lo que haga falta para el trabajo: archivos, fotos, partes del chat y de la memoria, y capturas cuando Tunti mira la pantalla. Las gratuitas pueden usarlos para mejorar sus modelos: no compartas datos personales o confidenciales. Estas peticiones no pasan por un servidor nuestro.
+Los chats, la memoria y los ajustes se guardan en tu PC en `%APPDATA%\Tunti`. Para responder, las IA en línea reciben tus mensajes y lo que haga falta para el trabajo: archivos, fotos, partes del chat y de la memoria, y capturas cuando Tunti mira la pantalla. Las gratuitas pueden usarlos para mejorar sus modelos: no compartas datos personales o confidenciales. Estas peticiones no pasan por un servidor nuestro; nuestro servidor solo ayuda a elegir qué IA usar y nunca recibe lo que escribes ([privacidad](https://tunti.eu/privacy.html)).
 
 **¿Tunti puede borrar mis archivos?**
 Cambia archivos solo cuando se lo pides y guarda una **copia de seguridad** diaria antes de modificar. El control del ordenador (clics, teclas) está **apagado** por defecto, pide permiso por chat y tiene el freno `Ctrl+Alt+Esc`.
@@ -26,7 +26,7 @@ Cambia archivos solo cuando se lo pides y guarda una **copia de seguridad** diar
 Normal: Tunti no tiene certificado de firma de pago. *Más información → Ejecutar de todas formas*.
 
 **La instalación se bloquea o no arranca.**
-Hacen falta ~2,5 GB libres (el instalador incluye un motor offline de 1,1 GB). Cierra programas pesados y reintenta.
+Hacen falta unos 8 GB libres (el instalador incluye un motor offline de 1,1 GB). Cierra programas pesados y reintenta.
 
 **¿Puedo ejecutarlo desde un pendrive?**
 Sí: existe la versión demo portátil para el pendrive TUNTI.

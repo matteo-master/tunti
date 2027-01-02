@@ -11,15 +11,14 @@
 </p>
 
 <p align="center">
-  <b>El asistente AI para Windows y Raspberry Pi que no solo responde: lo hace por ti.</b><br>
+  <b>El asistente AI para ordenador, Raspberry Pi y teléfono que no solo responde: lo hace por ti.</b><br>
   Solo AI gratuitas, sin claves API · desarrollado en Barcelona · VOLTALUNA
 </p>
 
 <p align="center">
   <a href="https://tunti.eu"><img alt="Web" src="https://img.shields.io/badge/web-tunti.eu-82f53b?style=for-the-badge&labelColor=0d1226"></a>
-  <a href="https://huggingface.co/datasets/masterbudz01/tunti"><img alt="Descarga" src="https://img.shields.io/badge/descarga-Hugging%20Face-5eead4?style=for-the-badge&labelColor=0d1226"></a>
-  <img alt="Versión" src="https://img.shields.io/badge/versi%C3%B3n-2.0-a78bfa?style=for-the-badge&labelColor=0d1226">
-  <img alt="Plataformas" src="https://img.shields.io/badge/Windows%2010%2F11%20%C2%B7%20Raspberry%20Pi%205-fb7185?style=for-the-badge&labelColor=0d1226">
+  <a href="https://tunti.eu/installa"><img alt="Descarga" src="https://img.shields.io/badge/descarga-tunti.eu%2Finstalla-5eead4?style=for-the-badge&labelColor=0d1226"></a>
+  <img alt="Plataformas" src="https://img.shields.io/badge/Windows%20%C2%B7%20Mac%20%C2%B7%20Linux%20%C2%B7%20Raspberry%20Pi%20%C2%B7%20Android%20%C2%B7%20iPhone-fb7185?style=for-the-badge&labelColor=0d1226">
 </p>
 
 ---
@@ -32,7 +31,7 @@ El mismo motor corre en tres sitios:
 
 | Dónde | Qué es |
 |---|---|
-| **Tunti para PC** | App para Windows 10/11: el agente completo, con la **oficina AI en 3D**. |
+| **Tunti para PC** | App para Windows 10/11 (Mac y Linux en Beta): el agente completo, con la **oficina AI en 3D**. |
 | **Tunti Brain** | El Tunti siempre encendido de casa, en Raspberry Pi 5: lo llamas por su nombre, responde con voz, ve con la cámara, controla los teléfonos. |
 | **Tunti Face** | Una pequeña pantalla táctil (ESP32) de escritorio que habla con el PC y con el Brain. |
 
@@ -44,28 +43,31 @@ También hay **app para el teléfono** (una PWA servida por el PC o el Brain) y 
 
 ## Descarga
 
-| Qué | Archivo | Notas |
+Todo empieza en una sola página, siempre actualizada: **[tunti.eu/installa](https://tunti.eu/installa)**. Allí están la última versión, el enlace para tu dispositivo y las huellas SHA-256 para comprobar.
+
+| Dispositivo | Cómo se instala | Estado |
 |---|---|---|
-| **Tunti para PC** | [`Tunti-Setup-2.0.1.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-2.0.1.exe) | Windows 10/11 64 bits · **1,73 GB** (incluye el motor offline) |
-| **Tunti Brain** | [`Tunti-Raspberry-2.0.1.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-2.0.1.tar.gz) | Raspberry Pi 5 · Raspberry Pi OS 64 bits |
-| Actualizaciones | [`update.json`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/update.json) | Feed firmado: Tunti se actualiza solo |
+| **Windows 10/11** (64 bits) | descarga el instalador desde la [página](https://tunti.eu/installa) (unos 1,7 GB, motor offline incluido) | oficial |
+| **Mac y Linux** | un solo comando en el terminal (abajo) | Beta |
+| **Raspberry Pi 4 y 5** | el mismo comando: también puede instalar el **Tunti Brain** completo | Beta |
+| **Android y iPhone** | sigue los pasos de la [página](https://tunti.eu/installa) | Beta |
+| **Tunti Face** (ESP32) | sigue los pasos de la [página](https://tunti.eu/installa) | Beta |
 
-Huellas de la versión **2.0.1**:
+En Mac, Linux y Raspberry Pi:
 
+```bash
+curl -fsSL https://tunti.eu/install | sh
 ```
-Tunti-Setup-2.0.1.exe        SHA-256  CD26047FECA24678067312083B9757DD8182457FDAAC5CEC689993B1E8F78808
-Tunti-Raspberry-2.0.1.tar.gz SHA-256  570DF44E9448B239DACC9C5D3FF09B316BBDBC327811058BB517BF3420954995
-```
 
-En Windows, para verificar: `Get-FileHash .\Tunti-Setup-2.0.1.exe -Algorithm SHA256`
+El comando reconoce el dispositivo, descarga la versión adecuada y comprueba su huella antes de instalarla.
 
-> Los archivos están en **Hugging Face** (enlaces arriba) y en la web. En este repositorio **no hay binarios**: solo documentación e imágenes.
+> En este repositorio **no hay instaladores**: solo documentación, imágenes y pruebas públicas de instalación.
 
 ---
 
 ## Instalación en tres pasos
 
-1. **Descarga** `Tunti-Setup-2.0.1.exe` y ábrelo. Windows muestra el aviso SmartScreen (la app no tiene certificado de firma de pago): *Más información → Ejecutar de todas formas*.
+1. **Descarga** Tunti para Windows desde [tunti.eu/installa](https://tunti.eu/installa) y ábrelo. Windows puede mostrar el aviso SmartScreen (la app no tiene certificado de firma de pago): primero comprueba que la huella SHA-256 sea igual a la escrita en la web, luego *Más información → Ejecutar de todas formas*. Para los demás dispositivos sigue la misma página.
 2. **Instala** y abre Tunti. Al primer arranque pide la licencia: tienes **7 días de prueba** automáticos, o activas un código.
 3. **Entra** con tu cuenta (email o Google) desde la web: Tunti obtiene sola la licencia de tu plan.
 
@@ -148,7 +150,7 @@ Detalles: **[docs/es/ACCOUNT-AND-LICENCES.md](docs/es/ACCOUNT-AND-LICENCES.md)**
 | Guía | Contenido |
 |---|---|
 | [Instalación en Windows](docs/es/INSTALL-WINDOWS.md) | requisitos, SmartScreen, licencia, actualizaciones, desinstalación |
-| [Instalación en la Raspberry](docs/es/INSTALL-RASPBERRY.md) | tar, `install.sh`, servicios, portal de configuración, Brain |
+| [Instalación en la Raspberry](docs/es/INSTALL-RASPBERRY.md) | un solo comando, servicios, portal de configuración, Brain |
 | [Oficina AI](docs/es/GUIDE-AI-OFFICE.md) | órdenes, turnos, topes, botones, informes |
 | [Teléfono](docs/es/GUIDE-PHONE.md) | app web, QR, órdenes desde el teléfono, control del teléfono |
 | [Brain y Face](docs/es/GUIDE-BRAIN-AND-FACE.md) | voz, cámara, pantalla ESP32, fuera de casa |
@@ -166,11 +168,11 @@ Las mismas guías están en **[inglés](docs/en/)** y en **[italiano](docs/it/)*
 
 **¿Hace falta internet?** Para las AI online sí: son servicios gratuitos. Con los modelos locales descargados y el motor de reserva incluido, Tunti sigue funcionando también offline.
 
-**¿Adónde van mis datos?** Se quedan en tu PC (`%APPDATA%\Tunti`). Las AI gratuitas reciben solo el texto de la petición, como cualquier chat online. Ningún servidor nuestro en medio.
+**¿Adónde van mis datos?** Los chats, la memoria y los ajustes se guardan en tu PC (`%APPDATA%\Tunti`). Para responder, las IA en línea reciben tus mensajes y lo que haga falta para el trabajo: archivos, fotos, partes del chat y de la memoria, y capturas cuando Tunti mira la pantalla. Las gratuitas pueden usarlos para mejorar sus modelos: no compartas datos personales o confidenciales. Estas peticiones no pasan por un servidor nuestro; nuestro servidor solo ayuda a elegir qué IA usar y nunca recibe lo que escribes ([privacidad](https://tunti.eu/privacy.html)).
 
 **¿Puedo usarlo en varios PC?** El plan Base es 1 dispositivo, el Pro 3.
 
-**¿Funciona en Mac o Linux?** Hoy Windows 10/11 y Raspberry Pi OS. El motor es Node/Electron: otros sistemas no están soportados oficialmente.
+**¿Funciona en Mac o Linux?** Sí, en Beta, igual que en Raspberry Pi, Android y iPhone. La versión oficial es la de Windows 10/11. Lo que funciona en cada dispositivo está en [tunti.eu/installa](https://tunti.eu/installa).
 
 Más respuestas: **[docs/es/FAQ.md](docs/es/FAQ.md)**
 
@@ -180,8 +182,8 @@ Más respuestas: **[docs/es/FAQ.md](docs/es/FAQ.md)**
 
 ## Estado del proyecto
 
-- **Versión**: 2.0.1 (31 de diciembre de 2026), oficial para Windows; los demás sistemas están en Beta.
-- **Actualizaciones**: automáticas y firmadas (Hugging Face → web → servidor de descarga).
+- **Versión**: oficial para Windows; los demás sistemas están en Beta. La última versión y las novedades están siempre en [tunti.eu/novita.html](https://tunti.eu/novita.html).
+- **Actualizaciones**: automáticas y firmadas. La app de iPhone se actualiza instalando la versión nueva desde la web.
 - **Bugs y propuestas**: abre una [issue](https://github.com/matteo-master/tunti/issues) con la versión y lo que ha pasado. Los logs están en `%APPDATA%\Tunti\logs` (las claves ya están ocultas).
 
 ---
@@ -190,19 +192,3 @@ Más respuestas: **[docs/es/FAQ.md](docs/es/FAQ.md)**
   <b>VOLTALUNA</b> · Desarrollado en Barcelona · <a href="https://tunti.eu">tunti.eu</a><br>
   <sub>Este repositorio contiene solo documentación, imágenes y enlaces: ningún código del proyecto, ningún instalador.</sub>
 </p>
-
-## Novedades de la 2.0.1
-
-Si una petición necesita un programa que falta, como un compilador de C++, Tunti lo dice y pregunta antes de instalarlo, en lugar de buscar por todo el disco. Los comandos que instalan un programa piden antes tu sí, y Detener cierra también los programas iniciados. Los paquetes añadidos con pip o npm todavía no pasan por esta pregunta.
-
-## Novedades 2.0
-
-Primera versión oficial para Windows. Un oído nuevo para las órdenes por voz, que trabaja en el PC. En los PC adecuados Tunti descarga solo, en segundo plano, un modelo de IA local más capaz (2,15 GB): se puede pausar, cancelar o quitar en Ajustes › Modelos locales. Allí está también «Solo en este PC», que apaga las IA y los servicios en línea.
-
-## Version 1.9.61
-
-Z-Image y Wan 2.2 se pueden instalar localmente desde ajustes en equipos compatibles; tambien hay un modelo Wan Q4 opcional. En las pruebas los videos locales son cortos (480x480, aproximadamente un segundo). El preset MiniMax M4 de Tokenator requiere una clave propia y tiene una cuota gratuita limitada.
-
-## Version 1.9.61
-
-Busca ajustes y abre directamente la pestana correspondiente.

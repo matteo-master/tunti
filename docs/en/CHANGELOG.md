@@ -1,6 +1,6 @@
 # Changelog
 
-Same entries as the website, in [tunti.eu/novita.html](https://tunti.eu/novita.html).
+The latest versions are described only on the website, always up to date: [tunti.eu/novita.html](https://tunti.eu/novita.html). Below are the older ones.
 
 ## 1.9.30 — 30 November 2026
 
@@ -114,4 +114,4 @@ Same entries as the website, in [tunti.eu/novita.html](https://tunti.eu/novita.h
 
 Older versions (1.0 → 1.7) are listed on the website's News page.
 
-Back to the **[README](../../README.en.md)**
+Back to the **[README](../../README.md)**

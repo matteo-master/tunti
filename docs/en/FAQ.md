@@ -12,10 +12,10 @@ No. Tunti runs on free, key-less services. If you want, you can add your own (Ge
 It answers in English, Italian and Spanish, and follows the language you write in. The interface is EN/ES/IT.
 
 **Which systems are supported?**
-Windows 10/11 64-bit and Raspberry Pi (Brain). The engine is Node/Electron: other systems are not officially supported.
+Windows 10/11 64-bit is the official version. Mac, Linux, Raspberry Pi, Android and iPhone are in Beta. What works on each device is listed on [tunti.eu/installa](https://tunti.eu/installa).
 
 **Where do my data go?**
-Chats, memory and settings are saved on your PC in `%APPDATA%\Tunti`. To answer, online AI services receive your messages and whatever a job needs: files, photos, parts of the chat and memory, and screenshots when Tunti looks at the screen. Free ones may use them to improve their models, so do not share personal or confidential data. These requests do not go through a server of ours.
+Chats, memory and settings are saved on your PC in `%APPDATA%\Tunti`. To answer, online AI services receive your messages and whatever a job needs: files, photos, parts of the chat and memory, and screenshots when Tunti looks at the screen. Free ones may use them to improve their models, so do not share personal or confidential data. These requests do not go through a server of ours; our server only helps choose which AI to use and never receives what you write ([privacy](https://tunti.eu/privacy.html)).
 
 **Can Tunti delete my files?**
 It only changes files when you ask it to, and it keeps a **daily backup** before modifying anything. Computer control (clicks, keys) is **off** by default, requires permission per chat, and has a `Ctrl+Alt+Esc` kill switch.
@@ -26,7 +26,7 @@ It only changes files when you ask it to, and it keeps a **daily backup** before
 Expected: Tunti has no paid code-signing certificate. *More info → Run anyway*.
 
 **The install gets stuck or won't start.**
-You need ~2.5 GB free (the installer bundles a 1.1 GB offline engine). Close heavy programs and retry.
+You need about 8 GB free (the installer bundles a 1.1 GB offline engine). Close heavy programs and retry.
 
 **Can I run it from a USB stick?**
 Yes: there is the portable demo version for the TUNTI USB stick.
@@ -90,4 +90,4 @@ Open an [issue](https://github.com/matteo-master/tunti/issues) including:
 
 ---
 
-Back to the **[README](../../README.en.md)** · More guides in **[docs/en](.)**
+Back to the **[README](../../README.md)** · More guides in **[docs/en](.)**

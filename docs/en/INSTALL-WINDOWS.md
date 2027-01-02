@@ -6,7 +6,7 @@
 |---|---|---|
 | OS | Windows 10 64-bit | Windows 11 64-bit |
 | Memory | 8 GB | 16 GB |
-| Disk | 2.5 GB free | 5 GB (local models are optional) |
+| Disk | 8 GB free | more, if you want other local models |
 | Network | needed for the online AI | — |
 | GPU | any | a GPU helps the local models |
 
@@ -14,14 +14,12 @@
 
 ## 1. Download
 
-- From the website: <https://tunti.eu> → **Download**
-- Or directly: [`Tunti-Setup-2.0.1.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-2.0.1.exe) (1.73 GB)
+- From the website: **[tunti.eu/installa](https://tunti.eu/installa)** → **Windows** (about 1.7 GB, always the latest version)
 
-Check the hash (optional but recommended):
+Check the fingerprint: it must be the same as the SHA-256 written next to the download on the website. If it is different, delete the file.
 
 ```powershell
-Get-FileHash .\Tunti-Setup-2.0.1.exe -Algorithm SHA256
-# 760B491486C979E473C7821BCBE8A57D9EF14892B9D4395AF6F3E8C1951552DA
+Get-FileHash "$HOME\Downloads\Tunti-Setup-*.exe" -Algorithm SHA256
 ```
 
 ## 2. Install
@@ -52,7 +50,7 @@ Without a licence the app does not start — a deliberate choice against piracy.
 
 ## Updates
 
-Tunti updates **itself**: it checks the signed version on Hugging Face, asks whether to install, downloads it, verifies sha512 and the signature, then restarts. Nothing for you to do.
+Tunti updates **itself**: it checks the signed version on Hugging Face, downloads it, verifies sha512 and the signature, and installs it when the PC is not in use, then reopens. Nothing for you to do.
 
 To check manually: *Settings → Updates*.
 
@@ -71,9 +69,9 @@ To check manually: *Settings → Updates*.
 | Answers are slow | Free AI services have queues and cooldowns (Pollinations ~30 s). Tunti automatically moves to the next service. |
 | A turn looks stuck | Press **Stop**: since 1.9.19 it stops immediately. If that is not enough, restart Tunti — the history is preserved. |
 | Computer control does not click | Check the switch in Settings and that you granted permission to the chat. |
-| Disk full / install fails | You need ~2.5 GB free: the installer bundles a 1.1 GB offline engine. |
+| Disk full / install fails | You need about 8 GB free: the installer bundles the offline engine. |
 | You need logs for a report | `%APPDATA%\Tunti\logs\tunti-YYYY-MM-DD.log` (keys are masked). |
 
 ---
 
-Back to the **[README](../../README.en.md)** · More guides in **[docs/en](.)**
+Back to the **[README](../../README.md)** · More guides in **[docs/en](.)**

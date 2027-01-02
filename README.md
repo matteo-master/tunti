@@ -11,16 +11,15 @@
 </p>
 
 <p align="center">
-  <b>The AI assistant for Windows and Raspberry Pi that doesn't just answer: it does the work for you.</b><br>
+  <b>The AI assistant for your computer, Raspberry Pi and phone that doesn't just answer: it does the work for you.</b><br>
   Free AI only, no API keys · built in Barcelona · by VOLTALUNA
 </p>
 
 <p align="center">
   <a href="https://tunti.eu"><img alt="Website" src="https://img.shields.io/badge/website-tunti.eu-82f53b?style=for-the-badge&labelColor=0d1226"></a>
-  <a href="https://huggingface.co/datasets/masterbudz01/tunti"><img alt="Download" src="https://img.shields.io/badge/download-Hugging%20Face-5eead4?style=for-the-badge&labelColor=0d1226"></a>
+  <a href="https://tunti.eu/installa"><img alt="Download" src="https://img.shields.io/badge/download-tunti.eu%2Finstalla-5eead4?style=for-the-badge&labelColor=0d1226"></a>
   <a href="https://github.com/matteo-master/tunti"><img alt="Repository" src="https://img.shields.io/badge/repo-matteo--master%2Ftunti-5eead4?style=for-the-badge&labelColor=0d1226"></a>
-  <img alt="Version" src="https://img.shields.io/badge/version-2.0.1-a78bfa?style=for-the-badge&labelColor=0d1226">
-  <img alt="Platforms" src="https://img.shields.io/badge/Windows%2010%2F11%20%C2%B7%20Raspberry%20Pi%205-fb7185?style=for-the-badge&labelColor=0d1226">
+  <img alt="Platforms" src="https://img.shields.io/badge/Windows%20%C2%B7%20Mac%20%C2%B7%20Linux%20%C2%B7%20Raspberry%20Pi%20%C2%B7%20Android%20%C2%B7%20iPhone-fb7185?style=for-the-badge&labelColor=0d1226">
 </p>
 
 ---
@@ -33,7 +32,7 @@ The same engine runs in three places:
 
 | Where | What it is |
 |---|---|
-| **Tunti for PC** | Windows 10/11 app: the full agent, with the **3D AI office**. |
+| **Tunti for PC** | Windows 10/11 app (Mac and Linux in Beta): the full agent, with the **3D AI office**. |
 | **Tunti Brain** | The always-on assistant at home, on a Raspberry Pi 5: call it by name, it answers by voice, sees through its camera, controls your phones. |
 | **Tunti Face** | A small touch screen (ESP32) for your desk that talks to the PC and the Brain. |
 
@@ -45,28 +44,31 @@ There is also a **phone app** (a PWA served by the PC or the Brain) and a **USB 
 
 ## Download
 
-| What | File | Notes |
+Everything starts from one page, always up to date: **[tunti.eu/installa](https://tunti.eu/installa)**. It has the latest version, the link for your device and the SHA-256 fingerprints to check.
+
+| Device | How to install it | Status |
 |---|---|---|
-| **Tunti for PC** | [`Tunti-Setup-2.0.1.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-2.0.1.exe) | Windows 10/11 64-bit · **1.73 GB** (includes the offline engine) |
-| **Tunti Brain** | [`Tunti-Raspberry-2.0.1.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-2.0.1.tar.gz) | Raspberry Pi 5 · Raspberry Pi OS 64-bit |
-| Updates | [`update.json`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/update.json) | Signed feed: Tunti updates itself |
+| **Windows 10/11** (64-bit) | download the installer from the [page](https://tunti.eu/installa) (about 1.7 GB, offline engine included) | official |
+| **Mac and Linux** | one command in the terminal (below) | Beta |
+| **Raspberry Pi 4 and 5** | the same command: it can also install the complete **Tunti Brain** | Beta |
+| **Android and iPhone** | follow the steps on the [page](https://tunti.eu/installa) | Beta |
+| **Tunti Face** (ESP32) | follow the steps on the [page](https://tunti.eu/installa) | Beta |
 
-Checksums for version **2.0.1**:
+On Mac, Linux and Raspberry Pi:
 
+```bash
+curl -fsSL https://tunti.eu/install | sh
 ```
-Tunti-Setup-2.0.1.exe        SHA-256  CD26047FECA24678067312083B9757DD8182457FDAAC5CEC689993B1E8F78808
-Tunti-Raspberry-2.0.1.tar.gz SHA-256  570DF44E9448B239DACC9C5D3FF09B316BBDBC327811058BB517BF3420954995
-```
 
-On Windows, to verify: `Get-FileHash .\Tunti-Setup-2.0.1.exe -Algorithm SHA256`
+The command recognises the device, downloads the right version and checks its fingerprint before installing it.
 
-> Builds are hosted on **Hugging Face** (links above) and on the website. This repository contains **no binaries**: only documentation and images.
+> This repository contains **no installers**: only documentation, images and public installation tests.
 
 ---
 
 ## Install in three steps
 
-1. **Download** `Tunti-Setup-2.0.1.exe` and run it. Windows shows the SmartScreen warning (the app has no paid code-signing certificate): *More info → Run anyway*.
+1. **Download** Tunti for Windows from [tunti.eu/installa](https://tunti.eu/installa) and open it. Windows may show the SmartScreen warning (the app has no paid code-signing certificate): first check that the SHA-256 fingerprint matches the one on the site, then *More info → Run anyway*. For other devices, follow the same page.
 2. **Install** and open Tunti. On first launch it asks for a licence: you get an automatic **7-day trial**, or you activate a code.
 3. **Sign in** with your account (email or Google) from the website: Tunti picks up the licence for your plan automatically.
 
@@ -124,7 +126,7 @@ Everything can be removed with one click: the installer stays light. RAM require
 - **Licence**: a signed code (Ed25519). Without one Tunti won't start — a deliberate choice against piracy.
 - Payments: Gumroad (Paddle pending approval).
 
-Details: **[docs/ACCOUNT-AND-LICENCES.md](docs/en/ACCOUNT-AND-LICENCES.md)** · Terms of use: **[docs/LICENSE.md](docs/en/LICENSE.md)**
+Details: **[docs/ACCOUNT-AND-LICENCES.md](docs/en/ACCOUNT-AND-LICENCES.md)** · Terms of use: **[docs/LICENSE.md](docs/LICENSE.md)**
 
 ---
 
@@ -133,7 +135,7 @@ Details: **[docs/ACCOUNT-AND-LICENCES.md](docs/en/ACCOUNT-AND-LICENCES.md)** · 
 | Guide | Contents |
 |---|---|
 | [Install on Windows](docs/en/INSTALL-WINDOWS.md) | requirements, SmartScreen, licence, updates, uninstall |
-| [Install on a Raspberry](docs/en/INSTALL-RASPBERRY.md) | tarball, `install.sh`, services, setup portal, the Brain |
+| [Install on a Raspberry](docs/en/INSTALL-RASPBERRY.md) | one command, services, setup portal, the Brain |
 | [AI office](docs/en/GUIDE-AI-OFFICE.md) | orders, shifts, caps, buttons, reports |
 | [Phone](docs/en/GUIDE-PHONE.md) | web app, QR, phone commands, controlling your phone |
 | [Brain and Face](docs/en/GUIDE-BRAIN-AND-FACE.md) | voice, camera, ESP32 screen, away from home |
@@ -149,11 +151,11 @@ Details: **[docs/ACCOUNT-AND-LICENCES.md](docs/en/ACCOUNT-AND-LICENCES.md)** · 
 
 **Does it need internet?** For the online AI, yes — they are free services. With the local models downloaded and the bundled fallback engine, Tunti keeps working offline too.
 
-**Where do my data go?** Chats, memory and settings are saved on your PC (`%APPDATA%\Tunti`). To answer, online AI services receive your messages and whatever a job needs: files, photos, parts of the chat and memory, and screenshots when Tunti looks at the screen. Free ones may use them to improve their models, so do not share personal or confidential data. These requests do not go through a server of ours.
+**Where do my data go?** Chats, memory and settings are saved on your PC (`%APPDATA%\Tunti`). To answer, online AI services receive your messages and whatever a job needs: files, photos, parts of the chat and memory, and screenshots when Tunti looks at the screen. Free ones may use them to improve their models, so do not share personal or confidential data. These requests do not go through a server of ours; our server only helps choose which AI to use and never receives what you write ([privacy](https://tunti.eu/privacy.html)).
 
 **Can I use it on more than one PC?** Base plan is 1 device, Pro is 3.
 
-**Mac or Linux?** Today Windows 10/11 and Raspberry Pi OS. The engine is Node/Electron; other systems are not officially supported.
+**Mac or Linux?** Yes, in Beta, and so are Raspberry Pi, Android and iPhone. Windows 10/11 is the official version. What works on each device is listed on [tunti.eu/installa](https://tunti.eu/installa).
 
 More answers: **[docs/FAQ.md](docs/en/FAQ.md)**
 
@@ -163,8 +165,8 @@ More answers: **[docs/FAQ.md](docs/en/FAQ.md)**
 
 ## Project status
 
-- **Version**: 2.0.1 (31 December 2026), official for Windows; the other systems are in Beta.
-- **Updates**: automatic and signed (Hugging Face → website → download server).
+- **Version**: official for Windows; the other systems are in Beta. The latest version and what is new are always on [tunti.eu/novita.html](https://tunti.eu/novita.html).
+- **Updates**: automatic and signed. The iPhone app is updated by installing the new version from the site.
 - **Bugs and ideas**: open an [issue](https://github.com/matteo-master/tunti/issues) with your version and what happened. Logs are in `%APPDATA%\Tunti\logs` (keys are masked automatically).
 
 ---
@@ -173,19 +175,3 @@ More answers: **[docs/FAQ.md](docs/en/FAQ.md)**
   <b>VOLTALUNA</b> · Built in Barcelona · <a href="https://tunti.eu">tunti.eu</a><br>
   <sub>This repository contains documentation, images and download links only: no project source code, no installers.</sub>
 </p>
-
-## New in 2.0.1
-
-If a request needs a program that is missing, such as a C++ compiler, Tunti says so and asks before installing it, instead of searching the whole disk. Commands that install a program ask for your yes first, and Stop also closes the programs that were started. Packages added with pip or npm are not covered by this question yet.
-
-## New in 2.0
-
-First official version for Windows. A new ear for voice commands that works on the PC. On suitable PCs Tunti downloads a more capable local AI model by itself in the background (2.15 GB): you can pause it, cancel it or remove it in Settings › Local models. There you also find “Only on this PC”, which switches off the online AIs and services.
-
-## Version 1.9.61
-
-Z-Image and Wan 2.2 can be installed locally in settings on compatible PCs; an optional Wan Q4 model is available. Tested local videos are short (480x480, about one second). The MiniMax M4 Tokenator preset requires your own key and has a limited free allowance.
-
-## Version 1.9.61
-
-Search settings to find an option and open its tab directly.
