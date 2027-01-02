@@ -1,6 +1,6 @@
 # Novedades, versión por versión
 
-Las mismas entradas que hay en la web, en [tunti.eu/novita.html](https://tunti.eu/novita.html).
+Las últimas versiones se describen solo en la web, siempre actualizada: [tunti.eu/novita.html](https://tunti.eu/novita.html). Aquí abajo están las más antiguas.
 
 ## 1.9.30 — 30 de noviembre de 2026
 

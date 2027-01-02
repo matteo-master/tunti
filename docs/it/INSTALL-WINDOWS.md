@@ -6,7 +6,7 @@
 |---|---|---|
 | Sistema | Windows 10 a 64 bit | Windows 11 a 64 bit |
 | Memoria | 8 GB | 16 GB |
-| Disco | 2,5 GB liberi | 5 GB (i modelli locali sono opzionali) |
+| Disco | 8 GB liberi | di più, se vuoi altri modelli locali |
 | Rete | serve per le AI online | — |
 | Scheda video | qualunque | una GPU aiuta i modelli locali |
 
@@ -14,14 +14,12 @@
 
 ## 1. Scarica
 
-- Dal sito: <https://tunti.eu> → **Download**
-- Oppure direttamente: [`Tunti-Setup-2.0.1.exe`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Setup-2.0.1.exe) (1,73 GB)
+- Dal sito: **[tunti.eu/installa](https://tunti.eu/installa)** → **Windows** (circa 1,7 GB, sempre l'ultima versione)
 
-Controlla l'impronta (facoltativo ma consigliato):
+Controlla l'impronta: deve essere uguale allo SHA-256 scritto accanto al download sul sito. Se è diversa, cancella il file.
 
 ```powershell
-Get-FileHash .\Tunti-Setup-2.0.1.exe -Algorithm SHA256
-# 760B491486C979E473C7821BCBE8A57D9EF14892B9D4395AF6F3E8C1951552DA
+Get-FileHash "$HOME\Downloads\Tunti-Setup-*.exe" -Algorithm SHA256
 ```
 
 ## 2. Installa
@@ -52,7 +50,7 @@ Senza licenza l'app non parte: è una scelta contro le copie pirata.
 
 ## Aggiornamenti
 
-Tunti si aggiorna **da solo**: controlla la versione firmata su Hugging Face, ti chiede se installarla, la scarica, verifica sha512 e firma, e si riapre. Non devi fare niente.
+Tunti si aggiorna **da solo**: controlla la versione firmata su Hugging Face, la scarica, verifica sha512 e firma, la installa quando non stai usando il PC e si riapre. Non devi fare niente.
 
 Per controllare a mano: *Impostazioni → Aggiornamenti*.
 
@@ -71,7 +69,7 @@ Per controllare a mano: *Impostazioni → Aggiornamenti*.
 | Le risposte sono lente | Le AI gratuite hanno code e pause (Pollinations ~30 s). Tunti passa da solo al servizio successivo. |
 | Un turno sembra bloccato | Premi **Stop**: dalla 1.9.19 si ferma subito. Se non basta, riavvia Tunti: la cronologia resta. |
 | Il controllo del computer non clicca | Controlla l'interruttore in Impostazioni e di aver dato il permesso alla chat. |
-| Disco pieno / installazione fallita | Servono ~2,5 GB liberi: l'installer include un motore offline da 1,1 GB. |
+| Disco pieno / installazione fallita | Servono circa 8 GB liberi: l'installer include il motore offline. |
 | Servono i log per una segnalazione | `%APPDATA%\Tunti\logs\tunti-AAAA-MM-GG.log` (le chiavi sono mascherate). |
 
 ---

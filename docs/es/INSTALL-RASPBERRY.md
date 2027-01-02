@@ -14,38 +14,24 @@
 
 ---
 
-## 1. Descarga el paquete
+## 1. Instala con un comando
 
-- Desde la web: <https://tunti.eu> → **Descargar**
-- Directo: [`Tunti-Raspberry-2.0.1.tar.gz`](https://huggingface.co/datasets/masterbudz01/tunti/resolve/main/Tunti-Raspberry-2.0.1.tar.gz)
-
-Huella: `717163E3A678B867F801F78809AFAB0C23C34662FEA63B74981142A9BA730EC2`
-
-## 2. Copia y descomprime
-
-De tu ordenador a la Pi (sustituye `tunti.local` por tu dirección):
+En la Raspberry (o conectado a ella con `ssh`) abre el terminal y pega:
 
 ```bash
-scp Tunti-Raspberry-2.0.1.tar.gz tunti@tunti.local:/tmp/
-ssh tunti@tunti.local
-tar -xzf /tmp/Tunti-Raspberry-2.0.1.tar.gz -C ~
+curl -fsSL https://tunti.eu/install | sh
 ```
 
-## 3. Instala
+Descarga siempre la última versión y comprueba su huella. En una Raspberry Pi 4 o 5 con al menos 4 GB pregunta si instalar el **Tunti Brain** completo, con voz, micrófono, altavoz y cámara (unos 2 GB): responde **s**. La contraseña de la Raspberry se pide una vez. Todos los detalles están en [tunti.eu/installa](https://tunti.eu/installa).
 
-```bash
-cd ~/tunti-raspberry
-./install.sh
-```
-
-El script:
+Después Tunti Brain:
 
 - instala Node 22 en `~/node` (sin `sudo` para la app);
 - crea `~/tunti-core` con el motor y los servicios systemd **de usuario**: `tunti-core`, `tunti-device`, `tunti-power-log`;
 - prepara `~/Tunti` (archivos compartidos) y `~/.tunti` (datos, chats, memoria);
 - deja Tunti escuchando en el puerto **20300**.
 
-## 4. Configuración guiada (portal)
+## 2. Configuración guiada (portal)
 
 Al primer arranque el Brain abre un **portal de configuración** (hotspot `Tunti-Setup-XXXX` si no hay red, luego página en `http://<ip-de-la-brain>/`):
 
@@ -53,7 +39,7 @@ Al primer arranque el Brain abre un **portal de configuración** (hotspot `Tunti
 2. **Altavoz Bluetooth** (opcional: la voz sale por ahí)
 3. **Licencia** — obligatoria también en el Brain: pega el código o entra con tu cuenta
 
-## 5. Voz y cámara
+## 3. Voz y cámara
 
 - La voz usa **Kokoro** (offline, voz italiana), con las voces neuronales Edge como primera alternativa y Piper como reserva.
 - Para despertarlo di **«Tunti»** (un oído rápido escucha la palabra, luego empieza la transcripción precisa).
@@ -79,10 +65,7 @@ Cada comando en el teléfono requiere que **tú lo pidas**: Tunti no envía mens
 
 ## Actualizaciones
 
-Dos caminos:
-
-1. desde el chat del PC conectado al Brain: *«actualízate»*;
-2. a mano: descarga el tar nuevo, descomprímelo y reinicia el motor (ver arriba).
+Tunti Brain se actualiza **solo**, únicamente con paquetes firmados por VOLTALUNA. Para hacerlo enseguida vuelve a lanzar el comando de instalación: memoria, chats y ajustes se conservan.
 
 ## Problemas habituales
 

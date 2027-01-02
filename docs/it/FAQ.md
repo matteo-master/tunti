@@ -12,10 +12,10 @@ No. Tunti funziona con servizi gratuiti **senza chiave**. Se vuoi, puoi collegar
 Risponde in italiano, spagnolo e inglese, e segue la lingua in cui scrivi. L'interfaccia è IT/ES/EN.
 
 **Su quali sistemi funziona?**
-Windows 10/11 a 64 bit e Raspberry Pi (Brain). Il motore è Node/Electron: altri sistemi non sono supportati ufficialmente.
+La versione ufficiale è quella per Windows 10/11 a 64 bit. Mac, Linux, Raspberry Pi, Android e iPhone sono in Beta. Cosa funziona su ogni dispositivo è scritto su [tunti.eu/installa](https://tunti.eu/installa).
 
 **I miei dati dove finiscono?**
-Chat, memoria e impostazioni sono salvate sul tuo PC in `%APPDATA%\Tunti`. Per rispondere, le AI online ricevono i tuoi messaggi e quello che serve al lavoro: file, foto, parti della chat e della memoria, e schermate quando Tunti guarda lo schermo. Quelle gratuite possono usarli per migliorare i loro modelli: non condividere dati personali o riservati. Queste richieste non passano da un nostro server.
+Chat, memoria e impostazioni sono salvate sul tuo PC in `%APPDATA%\Tunti`. Per rispondere, le AI online ricevono i tuoi messaggi e quello che serve al lavoro: file, foto, parti della chat e della memoria, e schermate quando Tunti guarda lo schermo. Quelle gratuite possono usarli per migliorare i loro modelli: non condividere dati personali o riservati. Queste richieste non passano da un nostro server; il nostro server aiuta solo a scegliere quale AI usare e non riceve mai quello che scrivi ([privacy](https://tunti.eu/privacy.html)).
 
 **Tunti può cancellare i miei file?**
 Cambia i file solo quando glielo chiedi e tiene una **copia di sicurezza** giornaliera prima di modificare. Il controllo del computer (clic, tasti) è **spento** di default, richiede permesso per ogni chat e ha il freno `Ctrl+Alt+Esc`.
@@ -26,7 +26,7 @@ Cambia i file solo quando glielo chiedi e tiene una **copia di sicurezza** giorn
 Normale: Tunti non ha un certificato di firma a pagamento. *Ulteriori informazioni → Esegui comunque*.
 
 **L'installazione si blocca o non parte.**
-Servono ~2,5 GB liberi (l'installer include un motore offline da 1,1 GB). Chiudi i programmi pesanti e riprova.
+Servono circa 8 GB liberi (l'installer include un motore offline da 1,1 GB). Chiudi i programmi pesanti e riprova.
 
 **Posso farlo girare da una chiavetta USB?**
 Sì: c'è la versione demo portatile per la chiavetta TUNTI.
